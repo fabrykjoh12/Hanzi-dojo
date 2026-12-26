@@ -82,18 +82,25 @@ describe('contentFitsBalloon', () => {
     // Heights: one bare line (~46px) up to a five-row pinyin speech with the
     // English revealed (~260px) — and past it, because a longer episode line
     // with readings on can exceed that.
+    //
+    // Collected, then asserted once: 224,220 separate expect() calls took 6s on
+    // a CI runner and tripped the 5s limit, which turned main red.
+    const spills = []
+    let boxes = 0
     for (const kind of ['speech', 'thought', 'reply']) {
       for (let w = 120; w <= 520; w += 4) {
         for (let h = 46; h <= 340; h += 2) {
           for (const seed of [0, 1, 7, 13, 25]) {
-            expect(
-              contentFitsBalloon(w, h, kind, seed),
-              kind + ' ' + w + '×' + h + ' seed ' + seed,
-            ).toBe(true)
+            boxes++
+            if (contentFitsBalloon(w, h, kind, seed) !== true) {
+              spills.push(kind + ' ' + w + '×' + h + ' seed ' + seed)
+            }
           }
         }
       }
     }
+    expect(boxes).toBe(224220)
+    expect(spills).toEqual([])
   })
 
   it('holds at the smallest box the geometry will draw', () => {
