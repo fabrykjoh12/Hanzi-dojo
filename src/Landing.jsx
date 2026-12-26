@@ -16,8 +16,9 @@ import {
 } from './onboardingPath'
 import { FLAGS } from './flags'
 import { useIsMobile } from './useIsMobile'
-import { encouragementFor, savePreloginPrefs, readPreloginPrefs, initialLandingMode } from './prelogin'
+import { encouragementFor, savePreloginPrefs, readPreloginPrefs, initialLandingMode, previousWizardStep } from './prelogin'
 import { isNativeApp } from './nativeShell'
+import { useBackHandler } from './useBackHandler'
 import NativeWelcome from './NativeWelcome'
 import {
   ArrowLeft, ArrowRight, BookOpen, GraduationCap, Layers, PenLine, Play, Sparkles,
@@ -296,6 +297,12 @@ export default function Landing({ authNotice = null }) {
   const [minutes, setMinutes] = useState(() => readPreloginPrefs()?.minutesPerDay || DEFAULT_MINUTES)
   const isMobile = useIsMobile()
   const navigate = useNavigate()
+  // Every step's Back, from one rule (prelogin.js) — the arrow on screen and
+  // Android's hardware button. The form is left out here because it has a step
+  // of its own to undo first (the reset form) and registers itself.
+  const previousStep = previousWizardStep(mode, { start: initialLandingMode(isNativeApp()), experience })
+  const goBack = () => setMode(previousStep)
+  useBackHandler(previousStep !== null && mode !== 'auth', goBack)
   // Pre-login: no account context yet, so the landing wizard always shows the
   // public set (Chinese-only). Gated tracks appear after sign-in on an admin
   // account via the language switcher.
@@ -426,7 +433,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'lang') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode(initialLandingMode(isNativeApp()))}
+      <WizardShell isMobile={isMobile} back={goBack}
         title="Which language are you learning?"
         subtitle="Pick one to start — you can add the others any time.">
         <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', width: '100%', maxWidth: '420px' }}>
@@ -457,7 +464,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'flashcard') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode(initialLandingMode(isNativeApp()))}
+      <WizardShell isMobile={isMobile} back={goBack}
         title="Your first flashcard"
         subtitle="This is how every word starts.">
         <FlashcardIntro onSeeStory={() => { track(EVENTS.TASTE_SHOWN, { reason: 'encounter' }); setMode('story') }} />
@@ -467,7 +474,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'story') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode('flashcard')}
+      <WizardShell isMobile={isMobile} back={goBack}
         title="Now meet it in a story"
         subtitle="A tea shop, a shopkeeper, and the word you just learned.">
         <MicroStory onComplete={finishEncounter} />
@@ -477,7 +484,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'firstdone') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode('story')}
+      <WizardShell isMobile={isMobile} back={goBack}
         title=""
         subtitle="">
         <EncounterComplete onContinue={() => setMode('experience')} />
@@ -487,7 +494,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'experience') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode('firstdone')} step={1} steps={3}
+      <WizardShell isMobile={isMobile} back={goBack} step={1} steps={3}
         title="How much Chinese do you know?"
         subtitle="An honest guess is plenty — nothing here is locked in.">
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', width: '100%', maxWidth: '400px' }}>
@@ -504,7 +511,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'purpose') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode('experience')} step={2} steps={3}
+      <WizardShell isMobile={isMobile} back={goBack} step={2} steps={3}
         title="Why are you learning Chinese?"
         subtitle="Pick everything that applies — it tunes your stories and examples.">
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', width: '100%', maxWidth: '400px' }}>
@@ -534,7 +541,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'minutes') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode('purpose')} step={3} steps={3}
+      <WizardShell isMobile={isMobile} back={goBack} step={3} steps={3}
         title="How much would you like to train each day?"
         subtitle={planEstimate(minutes)}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', width: '100%', maxWidth: '400px' }}>
@@ -559,7 +566,7 @@ export default function Landing({ authNotice = null }) {
 
   if (mode === 'building') {
     return (
-      <WizardShell isMobile={isMobile} back={() => setMode('minutes')}
+      <WizardShell isMobile={isMobile} back={goBack}
         title="Preparing your training path…"
         subtitle="Built from your answers — every line of it is changeable later.">
         <PathBuilding
@@ -582,7 +589,7 @@ export default function Landing({ authNotice = null }) {
       <Auth
         intro={intro}
         notice={authNotice}
-        onBack={() => setMode(experience ? 'minutes' : initialLandingMode(isNativeApp()))}
+        onBack={goBack}
       />
     )
   }

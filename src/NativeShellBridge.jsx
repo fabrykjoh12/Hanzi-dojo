@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import { isNativeApp, routeFromDeepLink, backAction, consumeLaunchUrl } from './nativeShell'
 import { isAuthDeepLink, completeNativeAuth, authLandingPath } from './nativeAuth'
+import { consumeBack } from './backStack'
 
 // Wires the Capacitor native shell into the router: deep links (universal
 // links, OAuth/magic-link callbacks) route into the SPA instead of opening a
@@ -83,6 +84,10 @@ export default function NativeShellBridge() {
         App.addListener('appUrlOpen', (event) => handleUrl(event && event.url))
           .then((handle) => handles.push(handle))
         App.addListener('backButton', (event) => {
+          // Whatever is open in front of the screen takes the press first — a
+          // wizard step, a sheet, the tour. The router cannot see any of it,
+          // and at `/` its only answer is to close the app.
+          if (consumeBack()) return
           const action = backAction(pathRef.current, Boolean(event && event.canGoBack))
           if (action === 'back') navigateRef.current(-1)
           else if (action === 'home') navigateRef.current('/', { replace: true })

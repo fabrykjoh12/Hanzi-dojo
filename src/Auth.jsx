@@ -12,6 +12,7 @@ import { signInWithProvider, signInWithAppleNative, authRedirectTo } from './nat
 import { isNativeApp } from './nativeShell'
 import { FLAGS } from './flags'
 import { useIsMobile } from './useIsMobile'
+import { useBackHandler } from './useBackHandler'
 
 export default function Auth({ intro = null, onBack = null, notice = null }) {
   const isMobile = useIsMobile()
@@ -28,6 +29,11 @@ export default function Auth({ intro = null, onBack = null, notice = null }) {
   const [loading, setLoading] = useState(false)
   const [message, setMessage] = useState(notice || '')
   const [messageKind, setMessageKind] = useState('error')   // 'error' | 'success'
+
+  // Android's hardware Back: out of the reset form first, then out of sign-in.
+  useBackHandler(resetMode || Boolean(onBack), () => {
+    if (resetMode) { setResetMode(false); setMessage('') } else onBack()
+  })
 
   // Where an emailed link must come back to. On the web that is this origin;
   // inside the store apps it is the app's own URL scheme, because

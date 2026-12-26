@@ -5,6 +5,7 @@ import { supabase } from './supabase'
 import { fetchPagedSafe } from './supabasePaging'
 import { getLevelLabel, getSystemLabel } from './utils'
 import { useIsMobile } from './useIsMobile'
+import { useBackHandler } from './useBackHandler'
 import { cleanMeaning } from './cleanMeaning'
 import { languageTheme, langAttr } from './languageTheme'
 import { ArrowLeft, Brush, Play, PenLine, Eye, EyeOff } from 'lucide-react'
@@ -24,6 +25,7 @@ export default function Writer({ profile, track, onBack }) {
   const [chars, setChars] = useState([])
   const [info, setInfo] = useState({})        // char → { reading, meaning }
   const [selected, setSelected] = useState(null)
+  useBackHandler(Boolean(selected), () => setSelected(null))   // = "All characters"
   const [loadState, setLoadState] = useState('loading')  // loading | ready | error
   const [showOutline, setShowOutline] = useState(true)
   const targetRef = useRef(null)

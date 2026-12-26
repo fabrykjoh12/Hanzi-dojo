@@ -6,6 +6,7 @@ import { languageTheme } from './languageTheme'
 import { cleanMeaning } from './cleanMeaning'
 import { chatStyleFor, classifyMissionWords } from './chatMissions'
 import { X, Volume2, Bookmark, Check, Type, Languages, SplitSquareHorizontal, MessageCircleMore, Trophy } from 'lucide-react'
+import { useBackHandler } from './useBackHandler'
 
 // Word-to-World Chat Mission runner. Renders a mission (from chatMissions.js) as
 // a mobile messaging-app conversation, then a comprehension check, a reply
@@ -112,6 +113,9 @@ export default function ChatMission({ mission, vocab, session, track, dayBuckets
     const t = setTimeout(() => { try { closeBtnRef.current && closeBtnRef.current.focus() } catch { /* noop */ } }, 0)
     return () => { window.removeEventListener('keydown', onKey); clearTimeout(t) }
   }, [onClose])
+
+  // Android's hardware Back: the word lookup first, then the mission.
+  useBackHandler(true, () => (selected ? setSelected(null) : onClose()))
 
   useEffect(() => () => { try { window.speechSynthesis.cancel() } catch { /* noop */ } }, [])
 

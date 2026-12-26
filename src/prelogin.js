@@ -15,6 +15,27 @@ export function initialLandingMode(native) {
   return native ? 'welcome' : 'landing'
 }
 
+// The wizard step before this one, or null where there is nothing to go back
+// to and Back means "leave the app". `start` is the screen this surface opened
+// on (initialLandingMode). The whole wizard lives at `/`, so the router cannot
+// answer this; the arrow on screen and Android's hardware Back both ask here,
+// which is what keeps them from disagreeing.
+export function previousWizardStep(mode, { start = 'landing', experience = null } = {}) {
+  switch (mode) {
+    case 'lang':
+    case 'flashcard': return start
+    case 'story': return 'flashcard'
+    case 'firstdone': return 'story'
+    case 'experience': return 'firstdone'
+    case 'purpose': return 'experience'
+    case 'minutes': return 'purpose'
+    case 'building': return 'minutes'
+    // Reached two ways: from the end of the wizard, or straight from "Log in".
+    case 'auth': return experience ? 'minutes' : start
+    default: return null
+  }
+}
+
 // Icons and tints live with the screens that render these (lucide components
 // don't belong in a pure module); this list is the data only.
 export const REASONS = [

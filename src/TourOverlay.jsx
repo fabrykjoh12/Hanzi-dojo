@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react
 import { trapDialogFocus } from './dialogFocus'
 import { ink } from './languageTheme'
 import { visibleSteps, nextStepIndex, cardPlacement } from './tour'
+import { useBackHandler } from './useBackHandler'
 
 // ── TourOverlay ──────────────────────────────────────────────────────────────
 // The presentation half of the first-run tour (all behaviour is in tour.js):
@@ -101,6 +102,9 @@ export default function TourOverlay({ steps, accentHex, onClose }) {
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   }, [close])
+  // Same promise for Android's hardware Back — on Home it would otherwise
+  // close the app instead of the tour.
+  useBackHandler(true, () => close('skipped'))
 
   // Move focus into the card on each step (aria-modal hides the page behind).
   const ready = Boolean(step && rect)

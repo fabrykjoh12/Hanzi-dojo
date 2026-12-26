@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import {
-  REASONS, examLabelFor, reasonLabel, encouragementFor, tastedWordsLine, initialLandingMode,
+  REASONS, examLabelFor, reasonLabel, encouragementFor, tastedWordsLine, initialLandingMode, previousWizardStep,
 } from './prelogin'
 
 describe('initialLandingMode', () => {
@@ -10,6 +10,33 @@ describe('initialLandingMode', () => {
 
   it('sends the installed app to a welcome screen — the store listing was the pitch', () => {
     expect(initialLandingMode(true)).toBe('welcome')
+  })
+})
+
+describe('previousWizardStep', () => {
+  // The order a newcomer walks forward in. Back must retrace it exactly.
+  const FORWARD = ['flashcard', 'story', 'firstdone', 'experience', 'purpose', 'minutes', 'building']
+
+  it('retraces the wizard one step at a time, down to the screen the app opened on', () => {
+    for (const start of ['landing', 'welcome']) {
+      const walked = []
+      let mode = 'building'
+      while (mode !== null) {
+        walked.unshift(mode)
+        mode = previousWizardStep(mode, { start, experience: 'new' })
+      }
+      expect(walked).toEqual([start, ...FORWARD])
+    }
+  })
+
+  it('has nothing before the opening screen, so Back may leave the app there', () => {
+    expect(previousWizardStep('landing', { start: 'landing' })).toBe(null)
+    expect(previousWizardStep('welcome', { start: 'welcome' })).toBe(null)
+  })
+
+  it('leaves sign-in by the door it was entered through', () => {
+    expect(previousWizardStep('auth', { start: 'welcome', experience: null })).toBe('welcome')
+    expect(previousWizardStep('auth', { start: 'welcome', experience: 'new' })).toBe('minutes')
   })
 })
 

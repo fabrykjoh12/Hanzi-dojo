@@ -18,6 +18,7 @@ import logo from './assets/Hanzi-logo.png'
 import bgLogin from './assets/bg-login.webp'
 import { BRAND_NAME, heroWordmarkStyle } from './brand'
 import { ArrowRight, BookOpen, GraduationCap, Layers, Lock, PenLine, Play } from 'lucide-react'
+import { useBackHandler } from './useBackHandler'
 
 // The languages onboarding offers. With non-Chinese tracks paused this is a
 // single language, so we skip the picker step and start on "What's your level?"
@@ -67,6 +68,15 @@ export default function Onboarding({ session, onComplete }) {
   // Captured during render (before the clear effect below) so the value survives
   // to be handed to the first-session welcome after onboarding completes.
   const [tastedWords] = useState(() => readPreloginPrefs()?.tastedWords || [])
+
+  // One step back — the button on each step and Android's hardware Back. Only
+  // the first step has none; there, Back leaves the app like any other home.
+  const goBack = () => {
+    if (saving) return   // the account is being written — nothing to go back to
+    if (step === 2) { setTier(null); setLevel(null) }
+    setStep(step - 1)
+  }
+  useBackHandler(step > (SOLO_LANGUAGE ? 2 : 1), goBack)
 
   useEffect(() => { track(EVENTS.ONBOARDING_STARTED) }, [])
   // Consume the pre-login prefs once so returning to onboarding later starts clean.
@@ -425,7 +435,7 @@ export default function Onboarding({ session, onComplete }) {
 
                 <div style={{ display: 'flex', gap: '12px', marginTop: '28px' }}>
                   {!SOLO_LANGUAGE && (
-                    <button onClick={() => { setStep(1); setTier(null); setLevel(null) }} style={backBtn}>Back</button>
+                    <button onClick={goBack} style={backBtn}>Back</button>
                   )}
                   <button
                     onClick={() => {
@@ -504,7 +514,7 @@ export default function Onboarding({ session, onComplete }) {
               ))}
             </div>
             <div style={{ display: 'flex', gap: '12px', marginTop: '28px' }}>
-              <button onClick={() => setStep(2)} style={backBtn}>Back</button>
+              <button onClick={goBack} style={backBtn}>Back</button>
               <button
                 onClick={() => setStep(4)}
                 style={{
@@ -614,7 +624,7 @@ export default function Onboarding({ session, onComplete }) {
 
             {error && <p style={{ color: '#DC2626', fontSize: '13px', marginTop: '12px', textAlign: 'center' }}>{error}</p>}
             <div style={{ display: 'flex', gap: '12px', marginTop: '24px' }}>
-              <button onClick={() => setStep(3)} style={backBtn}>Back</button>
+              <button onClick={goBack} style={backBtn}>Back</button>
               <button
                 onClick={handleFinish}
                 disabled={saving}

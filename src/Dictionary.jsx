@@ -22,6 +22,7 @@ import { searchDict, getDictEntryById, getDictEntryByWord, addDictEntryToDeck, i
 import DictEntryView from './DictEntryView'
 import { sheetOverlayStyle, sheetShellStyle, sheetHeaderStyle, sheetHandleStyle, sheetBodyStyle } from './sheetLayout'
 import { ArrowLeft, Search, Clock, X, WifiOff, AlertCircle } from 'lucide-react'
+import { useBackHandler } from './useBackHandler'
 
 // Built-in dictionary: search ANY word in the current language (every level, not
 // just your own), hear it, and add it to your deck — the same lookup sheet the
@@ -290,12 +291,17 @@ export default function Dictionary({ session, profile, track, onBack }) {
   // keyboard parity with the backdrop tap, the same as every other overlay in
   // the app. This sheet was the only one you could not get out of by keyboard.
   const entryDepth = entryStack.length
+  const closeOneEntry = () => {
+    setEntryError(null)
+    setEntryStack(s => (s.length > 1 ? s.slice(0, -1) : []))
+  }
+  // …and Android's hardware Back, which would otherwise leave the dictionary.
+  useBackHandler(entryDepth > 0, closeOneEntry)
   useEffect(() => {
     if (entryDepth === 0) return undefined
     const onKey = (e) => {
       if (e.key !== 'Escape') return
-      setEntryError(null)
-      setEntryStack(s => (s.length > 1 ? s.slice(0, -1) : []))
+      closeOneEntry()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)

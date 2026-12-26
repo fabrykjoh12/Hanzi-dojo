@@ -7,6 +7,7 @@ import { isWritingMatch, normalizeRomaji, hasKanji } from './writingMatch'
 import { shouldNudge } from './practiceSignal'
 import { NOT_AN_UNVERIFIED_CLAIM, PRIOR_KNOWLEDGE_COLUMNS } from './knowledgeState'
 import { useIsMobile } from './useIsMobile'
+import { useBackHandler } from './useBackHandler'
 import { toRomaji } from 'wanakana'
 import {
   ArrowLeft, ArrowRight, BarChart3, Check, CheckCircle2,
@@ -268,6 +269,8 @@ export default function Writing({ session, track, onBack }) {
   const [cardsByVocab, setCardsByVocab] = useState({})
   const [writingStats, setWritingStats] = useState({})
   const [phase, setPhase] = useState('start')
+  // Android's hardware Back = the "Exit" / "Back" buttons of a round and of Stats.
+  useBackHandler(phase !== 'start', () => setPhase('start'))
   const [selectedCount, setSelectedCount] = useState(15)
   const [queue, setQueue] = useState([])
   const [index, setIndex] = useState(0)

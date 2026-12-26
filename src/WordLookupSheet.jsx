@@ -11,6 +11,7 @@ import {
 import { MICRO } from './designTokens'
 import { X, Volume2, Bookmark, MapPin, UserRound } from 'lucide-react'
 import { trapDialogFocus } from './dialogFocus'
+import { useBackHandler } from './useBackHandler'
 
 // Same green the story text uses for a name or a curated place name, so the
 // sheet and the word on the page never disagree about what kind of word this is.
@@ -77,6 +78,9 @@ export default function WordLookupSheet({ selected, theme, accent, userCards, la
   const { entry: dictEntry, loading: dictLoading } = useDictEntry(dictWordFor(selected, lang, grammar))
   // Measuring and repositioning only — the geometry lives in anchoredPopover.js.
   const { ref: popRef, mode, place } = useAnchoredPopover(selected ? anchor : null, onClose)
+
+  // Android's hardware Back closes the lookup, not the story behind it.
+  useBackHandler(Boolean(selected), onClose)
 
   // Dialog focus management: remember the word that opened the sheet, move
   // focus into it (so a screen reader announces the lookup instead of silence),

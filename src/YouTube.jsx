@@ -4,6 +4,7 @@ import { getLevelLabel, getSystemLabel } from './utils'
 import { languageTheme } from './languageTheme'
 import { useIsMobile } from './useIsMobile'
 import { externalLinkProps } from './externalLink'
+import { useBackHandler } from './useBackHandler'
 
 function getVideoId(url) {
   if (!url) return null
@@ -175,6 +176,7 @@ export default function YouTube({ profile, track, onBack }) {
   const [loadError, setLoadError] = useState(false)
   const [loadAttempt, setLoadAttempt] = useState(0)   // bumped by Retry to re-run the loader
   const [playing, setPlaying] = useState(null)   // video being watched inline
+  useBackHandler(Boolean(playing), () => setPlaying(null))
   const isMobile = useIsMobile()
 
   const theme = languageTheme(profile.active_language)

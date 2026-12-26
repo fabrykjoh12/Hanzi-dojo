@@ -9,6 +9,7 @@ import { gradeCardWrite, newOpId } from './syncQueue'
 import { TEST_UNLOCK_MASTERY_PCT } from './mastery'
 import { useIsMobile } from './useIsMobile'
 import InfoTip from './InfoTip'
+import { useBackHandler } from './useBackHandler'
 import {
   ArrowLeft, ArrowRight, Check, CheckCircle2, Clock, CloudOff,
   GraduationCap, Lock, RotateCcw, ShieldCheck, X,
@@ -234,6 +235,9 @@ export default function Test({ session, profile, track, onBack }) {
   const [lastResult, setLastResult] = useState(null)
   // Two-step in-UI confirm for ending the quiz early (no native dialogs).
   const [confirmingEnd, setConfirmingEnd] = useState(false)
+  // Android's hardware Back mid-test asks before it costs the learner up to 29
+  // answers: the first press opens "End now / Keep going", the next is "Keep going".
+  useBackHandler(phase === 'testing' && !saving, () => setConfirmingEnd(open => !open))
   const [rescheduleError, setRescheduleError] = useState(null)
 
   const { accentHex, fontFamily, languageName } = getLanguageDetails(profile, track)

@@ -3,6 +3,7 @@ import { supabase } from './supabase'
 import { languageTheme, ink } from './languageTheme'
 import { getLevelLabel } from './utils'
 import { useIsMobile } from './useIsMobile'
+import { useBackHandler } from './useBackHandler'
 import { flatPanel, NUM } from './designTokens'
 import { toast } from './toast'
 import { PACING, estimateDays } from './priorKnowledge'
@@ -119,6 +120,8 @@ export default function KnownWords({ session, profile, track, onBack }) {
     setTicked(new Set())
     setOpenLevels(new Set())
   }
+  // Android's hardware Back: from the checked list to the pasted text, then out.
+  useBackHandler(Boolean(pasteResult), clearPaste)
 
   const toggle = (id) => {
     if (carded.has(id)) return
