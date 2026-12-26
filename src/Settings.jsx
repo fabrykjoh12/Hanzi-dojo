@@ -163,7 +163,9 @@ export default function Settings({ session, profile, onUpdate, onBack }) {
           Tune how studying feels. Daily goal and reset controls live in Profile.
         </p>
 
-        <div style={{ display: 'grid', gap: '14px' }}>
+        {/* minmax(0, …): an automatic column grows to its widest child, and one
+            card that cannot shrink then pushes every card off a phone's edge. */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: '14px' }}>
           {/* Appearance */}
           <Card icon={Palette} title="Appearance" text="Choose a light or dark theme for the whole app." accentHex={accentHex}>
             <Segmented
@@ -488,7 +490,7 @@ function Card({ icon: Icon, title, text, accentHex, children }) {
 
 function Segmented({ value, onChange, options, accentHex, label }) {
   return (
-    <div role="group" aria-label={label} style={{ display: 'inline-flex', gap: '8px', background: 'var(--surface-2)', padding: '4px', borderRadius: '12px' }}>
+    <div role="group" aria-label={label} style={{ display: 'inline-flex', flexWrap: 'wrap', gap: '8px', background: 'var(--surface-2)', padding: '4px', borderRadius: '12px' }}>
       {options.map(opt => {
         const active = value === opt.key
         const Icon = opt.icon

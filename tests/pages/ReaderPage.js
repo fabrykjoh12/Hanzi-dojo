@@ -22,9 +22,12 @@ export class ReaderPage {
   // the hero — which may show the same title — never shadows the poster.
   async openStoryByTitle(title) {
     await this.gotoStories();
-    const card = this.page.getByTestId('story-shelf-rail')
-      .getByRole('button', { name: new RegExp(title) }).first();
-    await card.click();
+    const shelf = this.page.getByTestId('story-shelf-rail');
+    await shelf.getByRole('button', { name: new RegExp(title) }).first().click();
+    // The reader is a lazy chunk, so on a slow machine the shelf stays up for a
+    // moment after the tap — and its hero has a "Start reading" button too. The
+    // next step in a test must not be able to press that one.
+    await shelf.first().waitFor({ state: 'detached' });
   }
 
   // Serial chapters live behind their series poster: open the series page,

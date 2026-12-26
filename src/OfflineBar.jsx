@@ -69,10 +69,10 @@ export default function OfflineBar({ session, navVisible = true }) {
   if (online && pending === 0) return null
 
   const bar = {
-    position: 'fixed', left: '50%', transform: 'translateX(-50%)',
+    position: 'fixed', left: '16px', right: '16px', margin: '0 auto', width: 'fit-content',
     bottom: floatingBottom(navVisible), zIndex: 55,
     display: 'flex', alignItems: 'center', gap: '9px',
-    maxWidth: 'calc(100vw - 32px)',
+    pointerEvents: 'none',
     padding: '10px 16px', borderRadius: '999px',
     background: online ? 'var(--surface)' : '#3A3733',
     color: online ? 'var(--text)' : '#F5F1EA',
@@ -85,8 +85,8 @@ export default function OfflineBar({ session, navVisible = true }) {
     <div style={bar} role="status" aria-live="polite">
       {!online ? (
         <>
-          <WifiOff size={15} strokeWidth={2.2} />
-          <span>Offline — your reviews are saved on this device and sync when you reconnect.</span>
+          <WifiOff size={15} strokeWidth={2.2} style={{ flexShrink: 0 }} />
+          <span>{navVisible ? 'Offline — your reviews are saved on this device and sync when you reconnect.' : 'Offline — reviews are saved here'}</span>
         </>
       ) : (
         <>
