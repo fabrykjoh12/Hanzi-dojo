@@ -83,7 +83,7 @@ async function fetchAll(table, select, apply) {
 // get one check of their own: that they are the shape a dictionary save has.
 // That is what keeps a curriculum row which lost its level from silently
 // dropping out of the corpus instead of being reported.
-const allActive = await fetchAll('vocabulary', 'id, word, reading, reading_plain, meaning, level, sort_order, audio_path',
+const allActive = await fetchAll('vocabulary', 'id, word, reading, reading_plain, meaning, example_sentence, level, sort_order, audio_path',
   q => q.eq('language', LANGUAGE).eq('system', SYSTEM).eq('is_active', true))
 const vocabulary = allActive.filter(row => row.level != null)
 const learnerAdded = allActive.filter(row => row.level == null)

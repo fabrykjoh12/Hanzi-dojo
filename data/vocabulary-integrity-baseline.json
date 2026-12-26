@@ -5,6 +5,10 @@
   "no-audio": 4470,
   "tts-orphan": 7416,
   "truncated-cross-reference": 35,
+  "proper-noun-reading": 25,
+  "degenerate-sense": 10,
+  "cut-off-meaning": 4,
+  "example-without-word": 4,
   "reading-has-digit": 2
  }
 }

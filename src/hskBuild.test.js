@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { cleanHskMeaning, hskEntryToRow, buildLevelRows, isDegenerateMeaning, TAG_SETS } from './hskBuild'
+import { cleanHskMeaning, hskEntryToRow, buildLevelRows, isDegenerateMeaning, pickForm, TAG_SETS } from './hskBuild'
 
 const entry = (simplified, level, frequency, pinyin, meanings) => ({
   simplified, level, frequency, forms: [{ transcriptions: { pinyin }, meanings }],
@@ -37,6 +37,31 @@ describe('hskEntryToRow', () => {
     expect(hskEntryToRow(entry('', ['new-1'], 1, 'x', ['y']))).toBeNull()
     expect(hskEntryToRow(entry('好', ['new-1'], 1, '', ['y']))).toBeNull()
     expect(hskEntryToRow(entry('好', ['new-1'], 1, 'hǎo', []))).toBeNull()
+  })
+  it('teaches the word, not whichever dictionary form happens to come first', () => {
+    // The shape upstream really has: one form per reading, dictionary order.
+    // Every fixture above has a single form, which is why taking forms[0] went
+    // unnoticed until 366 cards taught the wrong thing (HD-AUD-006).
+    const forms = (...list) => ({ simplified: 'x', forms: list.map(([pinyin, ...meanings]) => ({ transcriptions: { pinyin }, meanings })) })
+    // A place name before the everyday verb.
+    expect(hskEntryToRow({ ...forms(['Jiā', 'Canada (abbr. for 加拿大)', 'surname Jia'], ['jiā', 'to add; plus']), simplified: '加' }))
+      .toEqual({ word: '加', reading: 'jiā', meaning: 'to add; plus' })
+    // A surname first: the word used to be dropped from the course altogether.
+    expect(hskEntryToRow({ ...forms(['Pà', 'surname Pa'], ['pà', 'to be afraid', 'to fear']), simplified: '怕' }))
+      .toEqual({ word: '怕', reading: 'pà', meaning: 'to be afraid; to fear' })
+    // A rare reading with one sense before the common one with several.
+    expect(hskEntryToRow({ ...forms(['xié', 'head'], ['yè', 'page', 'leaf']), simplified: '页' }))
+      .toEqual({ word: '页', reading: 'yè', meaning: 'page; leaf' })
+    // A cross-reference is not a sense, even inside a form that is otherwise good.
+    expect(hskEntryToRow({ ...forms(['chuán', 'variant of 船', 'boat', 'ship']), simplified: '船' }))
+      .toEqual({ word: '船', reading: 'chuán', meaning: 'boat; ship' })
+  })
+  it('keeps upstream order when two forms are equally good, and a proper noun when it is all there is', () => {
+    const form = (pinyin, ...meanings) => ({ transcriptions: { pinyin }, meanings })
+    expect(pickForm([form('háng', 'row', 'line'), form('xíng', 'to walk', 'to go')]).reading).toBe('háng')
+    expect(pickForm([form('Běijīng', 'Beijing, capital of China')]).reading).toBe('Běijīng')
+    expect(pickForm([])).toBeNull()
+    expect(pickForm(undefined)).toBeNull()
   })
   it('returns null for a degenerate-only meaning', () => {
     expect(hskEntryToRow(entry('与', ['new-6'], 100, 'yú', ['variant of 欤']))).toBeNull()

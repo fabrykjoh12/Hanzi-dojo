@@ -15,6 +15,7 @@
 import { createClient } from '@supabase/supabase-js'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { buildLevelRows, TAG_SETS } from './src/hskBuild.js'
+import { applyToSeed, CORRECTIONS_FILE } from './vocabularyCorrections.mjs'
 
 const args = process.argv.slice(2)
 function arg(name, def) {
@@ -73,10 +74,13 @@ async function existingWords() {
 async function main() {
   const dataset = JSON.parse(readFileSync(source, 'utf8'))
   console.log(`Loaded ${dataset.length} HSK entries from ${source}. Cap ${cap}/level, levels ${lo}-${hi}, tagset ${tagSet} (${TAG_SETS[tagSet]}N).`)
+  // The senses and readings a person has corrected win over anything the build
+  // picks, or the next rebuild would quietly bring the wrong ones back.
+  const reviewed = JSON.parse(readFileSync(CORRECTIONS_FILE, 'utf8'))
   const exclude = await existingWords()
   console.log(`Excluding ${exclude.size} words already in the deck.`)
   for (let level = lo; level <= hi; level += 1) {
-    const rows = buildLevelRows(dataset, level, { cap, exclude, tagPrefix: TAG_SETS[tagSet] })
+    const rows = applyToSeed(buildLevelRows(dataset, level, { cap, exclude, tagPrefix: TAG_SETS[tagSet] }), reviewed, level)
     // Accumulate so a word can't reappear at a higher level within this run.
     for (const r of rows) exclude.add(r.word)
     const path = `${outDir}/hsk${level}.json`

@@ -32,7 +32,8 @@ We adapt CC-CEDICT rather than serving it verbatim. Specifically: pinyin
 readings are corrected where the raw data gave a rare reading instead of the
 everyday one, `u:` is normalised to `ü`, tone sandhi is applied, definitions are
 trimmed to what a learner needs, and entries are ordered into per-level study
-sets.
+sets. Cards corrected by hand are listed with the dictionary text they quote in
+`data/vocabulary-corrections.chinese.json`.
 
 **The adapted dictionary data is available under CC BY-SA 4.0.** That obligation
 attaches to the dictionary data itself. It does **not** place the Hanzi Dojo
