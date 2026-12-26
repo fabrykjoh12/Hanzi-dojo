@@ -2,12 +2,12 @@
   {
     "word": "所",
     "reading": "suǒ",
-    "meaning": "actually; place"
+    "meaning": "particle introducing a relative clause or passive; that which; place"
   },
   {
     "word": "哦",
-    "reading": "é",
-    "meaning": "to chant"
+    "reading": "ò",
+    "meaning": "oh (interjection indicating that one has just learned sth)"
   },
   {
     "word": "搞",
@@ -46,8 +46,8 @@
   },
   {
     "word": "处",
-    "reading": "chǔ",
-    "meaning": "to reside; to live"
+    "reading": "chù",
+    "meaning": "(bound form) place; locality; classifier for locations: spot, point"
   },
   {
     "word": "处理",
@@ -62,7 +62,7 @@
   {
     "word": "其",
     "reading": "qí",
-    "meaning": "his; her"
+    "meaning": "its; their; his"
   },
   {
     "word": "系统",
@@ -87,7 +87,7 @@
   {
     "word": "根本",
     "reading": "gēn běn",
-    "meaning": "fundamental; basic"
+    "meaning": "(not) at all; fundamental; basic"
   },
   {
     "word": "存在",
@@ -97,7 +97,7 @@
   {
     "word": "靠",
     "reading": "kào",
-    "meaning": "to lean against or on; to stand by the side of"
+    "meaning": "to depend on; to lean against or on; to come near to"
   },
   {
     "word": "现场",
@@ -151,8 +151,8 @@
   },
   {
     "word": "哈",
-    "reading": "Hā",
-    "meaning": "abbr. for 哈萨克斯坦, Kazakhstan; abbr. for 哈尔滨, Harbin"
+    "reading": "hā",
+    "meaning": "(interj.) ha!; (onom. for laughter)"
   },
   {
     "word": "及",
@@ -187,7 +187,7 @@
   {
     "word": "套",
     "reading": "tào",
-    "meaning": "to cover; to encase"
+    "meaning": "classifier for sets, collections; cover; to cover"
   },
   {
     "word": "曾经",
@@ -196,8 +196,8 @@
   },
   {
     "word": "黑",
-    "reading": "Hēi",
-    "meaning": "abbr. for Heilongjiang province 黑龙江"
+    "reading": "hēi",
+    "meaning": "black; dark"
   },
   {
     "word": "行为",
@@ -212,7 +212,7 @@
   {
     "word": "派",
     "reading": "pài",
-    "meaning": "clique; school"
+    "meaning": "to send (a person or resource); to dispatch; faction"
   },
   {
     "word": "眼",
@@ -252,7 +252,7 @@
   {
     "word": "便",
     "reading": "biàn",
-    "meaning": "plain; informal"
+    "meaning": "(formal) then; in that case; convenient"
   },
   {
     "word": "交易",
@@ -287,12 +287,12 @@
   {
     "word": "度",
     "reading": "dù",
-    "meaning": "to pass; to spend (time)"
+    "meaning": "degree (angles, temperature etc); limit; to spend (time)"
   },
   {
     "word": "至",
     "reading": "zhì",
-    "meaning": "to arrive; most"
+    "meaning": "to; until; to arrive"
   },
   {
     "word": "人民",
@@ -322,7 +322,7 @@
   {
     "word": "宝贝",
     "reading": "bǎo bèi",
-    "meaning": "treasured object; treasure"
+    "meaning": "darling; baby; treasure"
   },
   {
     "word": "位置",
@@ -362,7 +362,7 @@
   {
     "word": "亲",
     "reading": "qīn",
-    "meaning": "parent; one's own (flesh and blood)"
+    "meaning": "to kiss; close; one's own (flesh and blood)"
   },
   {
     "word": "自由",
@@ -401,8 +401,8 @@
   },
   {
     "word": "称",
-    "reading": "chèn",
-    "meaning": "to fit; balanced"
+    "reading": "chēng",
+    "meaning": "to name; to state; to weigh"
   },
   {
     "word": "分析",
@@ -427,7 +427,7 @@
   {
     "word": "地区",
     "reading": "dì qū",
-    "meaning": "local; regional"
+    "meaning": "region; area"
   },
   {
     "word": "冠军",
@@ -442,7 +442,7 @@
   {
     "word": "相当",
     "reading": "xiāng dāng",
-    "meaning": "equivalent to; appropriate"
+    "meaning": "quite; fairly; equivalent to"
   },
   {
     "word": "实现",
@@ -462,7 +462,7 @@
   {
     "word": "根",
     "reading": "gēn",
-    "meaning": "root; basis"
+    "meaning": "root; classifier for long slender objects; basis"
   },
   {
     "word": "建立",
@@ -472,7 +472,7 @@
   {
     "word": "集",
     "reading": "jí",
-    "meaning": "to gather; to collect"
+    "meaning": "classifier for sections of a TV series etc: episode; to gather"
   },
   {
     "word": "必要",
@@ -481,8 +481,8 @@
   },
   {
     "word": "抢",
-    "reading": "qiāng",
-    "meaning": "(literary) to knock against (esp. to knock one's head on the ground in grief or rage); opposite in direction; contrary"
+    "reading": "qiǎng",
+    "meaning": "to grab; to rob; to fight over"
   },
   {
     "word": "傻",
@@ -521,8 +521,8 @@
   },
   {
     "word": "追",
-    "reading": "duī",
-    "meaning": "to sculpt; to carve"
+    "reading": "zhuī",
+    "meaning": "to chase; to pursue; to court (one's beloved)"
   },
   {
     "word": "导致",
@@ -542,7 +542,7 @@
   {
     "word": "机构",
     "reading": "jī gòu",
-    "meaning": "mechanism; structure"
+    "meaning": "organization; institution; agency"
   },
   {
     "word": "反",
@@ -582,7 +582,7 @@
   {
     "word": "冲",
     "reading": "chōng",
-    "meaning": "(of water) to dash against; to mix with water"
+    "meaning": "to rush; to rinse; to flush"
   },
   {
     "word": "期待",
@@ -596,12 +596,12 @@
   },
   {
     "word": "朝",
-    "reading": "Cháo",
-    "meaning": "abbr. for 朝鲜 Korea"
+    "reading": "cháo",
+    "meaning": "towards; facing; dynasty"
   },
   {
     "word": "一旦",
-    "reading": "yī dàn",
+    "reading": "yídàn",
     "meaning": "in case (sth happens); if"
   },
   {
@@ -612,12 +612,12 @@
   {
     "word": "副",
     "reading": "fù",
-    "meaning": "secondary; auxiliary"
+    "meaning": "deputy; classifier for pairs, sets of things & facial expressions"
   },
   {
     "word": "事业",
     "reading": "shì yè",
-    "meaning": "undertaking; project"
+    "meaning": "career; undertaking; (charitable, political or revolutionary) cause"
   },
   {
     "word": "承认",
@@ -662,7 +662,7 @@
   {
     "word": "架",
     "reading": "jià",
-    "meaning": "to support; frame"
+    "meaning": "classifier for planes, large vehicles, radios etc; frame; to support"
   },
   {
     "word": "翻",
@@ -671,8 +671,8 @@
   },
   {
     "word": "时代",
-    "reading": "Shí dài",
-    "meaning": "Time, US weekly news magazine"
+    "reading": "shídài",
+    "meaning": "age; era; epoch"
   },
   {
     "word": "伟大",
@@ -707,7 +707,7 @@
   {
     "word": "系",
     "reading": "xì",
-    "meaning": "to connect; to relate to"
+    "meaning": "department; faculty; system"
   },
   {
     "word": "产品",
@@ -737,7 +737,7 @@
   {
     "word": "领导",
     "reading": "lǐng dǎo",
-    "meaning": "lead; leading"
+    "meaning": "leader; to lead; leadership"
   },
   {
     "word": "寻找",
@@ -767,7 +767,7 @@
   {
     "word": "代",
     "reading": "dài",
-    "meaning": "to substitute; to act on behalf of others"
+    "meaning": "generation; to substitute; dynasty"
   },
   {
     "word": "理论",
@@ -776,7 +776,7 @@
   },
   {
     "word": "网络",
-    "reading": "Wǎng luò",
+    "reading": "wǎngluò",
     "meaning": "Internet"
   },
   {
@@ -851,8 +851,8 @@
   },
   {
     "word": "藏",
-    "reading": "Zàng",
-    "meaning": "Tibet; abbr. for Xizang or Tibet Autonomous Region 藏"
+    "reading": "cáng",
+    "meaning": "to hide away; to conceal; to store"
   },
   {
     "word": "满足",
@@ -862,7 +862,7 @@
   {
     "word": "配",
     "reading": "pèi",
-    "meaning": "to join; to fit"
+    "meaning": "to match; to deserve; to mix"
   },
   {
     "word": "土地",
@@ -921,13 +921,13 @@
   },
   {
     "word": "保",
-    "reading": "Bǎo",
-    "meaning": "Bulgaria; Bulgarian"
+    "reading": "bǎo",
+    "meaning": "to protect; to keep; to guarantee"
   },
   {
     "word": "团",
     "reading": "tuán",
-    "meaning": "round; lump"
+    "meaning": "group; society; lump"
   },
   {
     "word": "制造",
@@ -976,8 +976,8 @@
   },
   {
     "word": "合",
-    "reading": "gě",
-    "meaning": "100 ml; one-tenth of a peck"
+    "reading": "hé",
+    "meaning": "to close; to join; to fit"
   },
   {
     "word": "风格",
@@ -1087,7 +1087,7 @@
   {
     "word": "愿",
     "reading": "yuàn",
-    "meaning": "honest; prudent"
+    "meaning": "to be willing; wish; hope"
   },
   {
     "word": "难以",
@@ -1122,7 +1122,7 @@
   {
     "word": "程序",
     "reading": "chéng xù",
-    "meaning": "procedures; sequence"
+    "meaning": "procedures; computer program; sequence"
   },
   {
     "word": "持续",
@@ -1187,7 +1187,7 @@
   {
     "word": "强大",
     "reading": "qiáng dà",
-    "meaning": "large; formidable"
+    "meaning": "powerful; big and strong; formidable"
   },
   {
     "word": "替",
@@ -1222,7 +1222,7 @@
   {
     "word": "记忆",
     "reading": "jì yì",
-    "meaning": "to remember; to recall"
+    "meaning": "memory; to remember; to recall"
   },
   {
     "word": "资金",
@@ -1346,8 +1346,8 @@
   },
   {
     "word": "欧洲",
-    "reading": "Oū zhōu",
-    "meaning": "Europe (abbr. for 欧罗巴洲)"
+    "reading": "Ōu zhōu",
+    "meaning": "Europe"
   },
   {
     "word": "损失",
@@ -1381,7 +1381,7 @@
   },
   {
     "word": "一致",
-    "reading": "yī zhì",
+    "reading": "yízhì",
     "meaning": "unanimous; identical (views or opinions)"
   },
   {
@@ -1467,17 +1467,17 @@
   {
     "word": "领",
     "reading": "lǐng",
-    "meaning": "neck; collar"
+    "meaning": "to lead; to receive; collar"
   },
   {
     "word": "滚",
     "reading": "gǔn",
-    "meaning": "to boil; to roll"
+    "meaning": "to roll; Get lost!; to boil"
   },
   {
     "word": "结",
-    "reading": "jiē",
-    "meaning": "(of a plant) to produce (fruit or seeds); Taiwan pr. [jié]"
+    "reading": "jié",
+    "meaning": "to tie; knot; to bind"
   },
   {
     "word": "讲话",
@@ -1532,7 +1532,7 @@
   {
     "word": "治",
     "reading": "zhì",
-    "meaning": "to rule; to govern"
+    "meaning": "to treat (a disease); to control; to rule"
   },
   {
     "word": "措施",
@@ -1662,7 +1662,7 @@
   {
     "word": "录",
     "reading": "lù",
-    "meaning": "to carve wood"
+    "meaning": "to record (sound); to copy"
   },
   {
     "word": "微笑",
@@ -1767,7 +1767,7 @@
   {
     "word": "不然",
     "reading": "bù rán",
-    "meaning": "not so; no"
+    "meaning": "or else; otherwise; if not"
   },
   {
     "word": "资格",
@@ -1826,8 +1826,8 @@
   },
   {
     "word": "资源",
-    "reading": "Zī yuán",
-    "meaning": "Ziyuan county in Guilin 林, Guangxi"
+    "reading": "zīyuán",
+    "meaning": "natural resource; resource"
   },
   {
     "word": "决赛",
@@ -1857,7 +1857,7 @@
   {
     "word": "配合",
     "reading": "pèi hé",
-    "meaning": "matching; fitting in with"
+    "meaning": "to cooperate; to coordinate with; to act in concert with"
   },
   {
     "word": "显得",
@@ -1942,7 +1942,7 @@
   {
     "word": "批",
     "reading": "pī",
-    "meaning": "to ascertain; to act on"
+    "meaning": "classifier for batches, lots, military flights; to criticize"
   },
   {
     "word": "主人",
@@ -2006,7 +2006,7 @@
   },
   {
     "word": "一路",
-    "reading": "yī lù",
+    "reading": "yílù",
     "meaning": "the whole journey; all the way"
   },
   {
@@ -2017,7 +2017,7 @@
   {
     "word": "拼",
     "reading": "pīn",
-    "meaning": "to piece together; to join together"
+    "meaning": "to piece together; to put together; to spell (words)"
   },
   {
     "word": "湖",
@@ -2121,8 +2121,8 @@
   },
   {
     "word": "现代",
-    "reading": "Xiàn dài",
-    "meaning": "Hyundai, South Korean company"
+    "reading": "xiàndài",
+    "meaning": "modern times; modern age; modern era"
   },
   {
     "word": "维持",
@@ -2216,8 +2216,8 @@
   },
   {
     "word": "诗",
-    "reading": "Shī",
-    "meaning": "abbr. for Shijing 诗经, the Book of Songs"
+    "reading": "shī",
+    "meaning": "poem; poetry; verse"
   },
   {
     "word": "类型",
@@ -2391,8 +2391,8 @@
   },
   {
     "word": "齐",
-    "reading": "Qí",
-    "meaning": "(name of states and dynasties at several different periods); surname Qi"
+    "reading": "qí",
+    "meaning": "neat; even; all together"
   },
   {
     "word": "市民",
@@ -2421,13 +2421,13 @@
   },
   {
     "word": "青",
-    "reading": "Qīng",
-    "meaning": "abbr. for 海, Qinghai Province"
+    "reading": "qīng",
+    "meaning": "green; blue; young (of people)"
   },
   {
     "word": "顺",
     "reading": "shùn",
-    "meaning": "to obey; to follow"
+    "meaning": "along; favorable; to follow"
   },
   {
     "word": "登",
@@ -2436,7 +2436,7 @@
   },
   {
     "word": "不幸",
-    "reading": "bù xìng",
+    "reading": "búxìng",
     "meaning": "misfortune; adversity"
   },
   {
@@ -2487,7 +2487,7 @@
   {
     "word": "较",
     "reading": "jiào",
-    "meaning": "to compare; to dispute"
+    "meaning": "(before an adjective) relatively; comparatively; rather; compared to"
   },
   {
     "word": "请求",
@@ -2517,7 +2517,7 @@
   {
     "word": "分别",
     "reading": "fēn bié",
-    "meaning": "to part; to leave each other; to distinguish; to tell apart"
+    "meaning": "respectively; to part; to distinguish"
   },
   {
     "word": "愿望",
@@ -2557,7 +2557,7 @@
   {
     "word": "灰",
     "reading": "huī",
-    "meaning": "ash; dust"
+    "meaning": "gray; ash; dust"
   },
   {
     "word": "堆",
@@ -2607,7 +2607,7 @@
   {
     "word": "使得",
     "reading": "shǐ de",
-    "meaning": "usable; workable"
+    "meaning": "to make; to cause; to bring about"
   },
   {
     "word": "公寓",
@@ -2632,7 +2632,7 @@
   {
     "word": "产",
     "reading": "chǎn",
-    "meaning": "to give birth; to reproduce"
+    "meaning": "to produce; to give birth; product"
   },
   {
     "word": "不足",
@@ -2662,12 +2662,12 @@
   {
     "word": "开发",
     "reading": "kāi fā",
-    "meaning": "to exploit (a resource); to open up (for development)"
+    "meaning": "to develop; to exploit (a resource); to open up (for development)"
   },
   {
     "word": "甲",
     "reading": "jiǎ",
-    "meaning": "first of the ten Heavenly Stems 干; (used for an unspecified person or thing)"
+    "meaning": "first; (used for an unspecified person or thing); shell or carapace"
   },
   {
     "word": "始终",
@@ -2712,7 +2712,7 @@
   {
     "word": "临时",
     "reading": "lín shí",
-    "meaning": "as the time draws near; at the last moment"
+    "meaning": "temporary; at the last moment; ad hoc"
   },
   {
     "word": "物品",
@@ -2732,7 +2732,7 @@
   {
     "word": "保安",
     "reading": "bǎo ān",
-    "meaning": "to ensure public security; to ensure safety (for workers engaged in production)"
+    "meaning": "security guard; public security; to ensure public security"
   },
   {
     "word": "实验室",
@@ -2772,7 +2772,7 @@
   {
     "word": "作出",
     "reading": "zuò chū",
-    "meaning": "to put out; to come up with"
+    "meaning": "to make (a choice, decision, proposal, response, comment etc)"
   },
   {
     "word": "搜索",
@@ -2782,7 +2782,7 @@
   {
     "word": "炸",
     "reading": "zhá",
-    "meaning": "to deep fry; Taiwan pr. [zhà]"
+    "meaning": "to deep fry"
   },
   {
     "word": "展开",
@@ -2892,7 +2892,7 @@
   {
     "word": "环节",
     "reading": "huán jié",
-    "meaning": "(zoology) segment (of the body of a worm, centipede etc); (fig.) a part of an integrated whole: aspect (of a project), element (of a policy), sector (of the economy), stage (of a process) etc"
+    "meaning": "a part of an integrated whole; stage (of a process)"
   },
   {
     "word": "转变",
@@ -2937,7 +2937,7 @@
   {
     "word": "主持",
     "reading": "zhǔ chí",
-    "meaning": "to take charge of; to manage or direct"
+    "meaning": "to preside over; to host; to take charge of"
   },
   {
     "word": "关闭",
@@ -2992,7 +2992,7 @@
   {
     "word": "届",
     "reading": "jiè",
-    "meaning": "to arrive at (place or time); period"
+    "meaning": "classifier for events, meetings, elections, sporting fixtures, years"
   },
   {
     "word": "认",
@@ -3117,7 +3117,7 @@
   {
     "word": "绕",
     "reading": "rào",
-    "meaning": "to wind; to coil (thread)"
+    "meaning": "to go round (an obstacle); to make a detour; to wind"
   },
   {
     "word": "玉米",
@@ -3491,8 +3491,8 @@
   },
   {
     "word": "大众",
-    "reading": "Dà zhòng",
-    "meaning": "Volkswagen (automobile manufacturer)"
+    "reading": "dàzhòng",
+    "meaning": "the masses; popular (of music, science etc)"
   },
   {
     "word": "假如",
@@ -3531,7 +3531,7 @@
   },
   {
     "word": "买卖",
-    "reading": "mǎi mài",
+    "reading": "mǎi mai",
     "meaning": "buying and selling; business"
   },
   {
@@ -3566,8 +3566,8 @@
   },
   {
     "word": "扇",
-    "reading": "shān",
-    "meaning": "to fan; to slap sb on the face"
+    "reading": "shàn",
+    "meaning": "fan; classifier for doors, windows etc"
   },
   {
     "word": "利润",
@@ -3591,8 +3591,8 @@
   },
   {
     "word": "匹",
-    "reading": "pī",
-    "meaning": "mate; one of a pair"
+    "reading": "pǐ",
+    "meaning": "classifier for horses, mules etc; classifier for cloth: bolt"
   },
   {
     "word": "随意",
@@ -3627,7 +3627,7 @@
   {
     "word": "太太",
     "reading": "tài tai",
-    "meaning": "married woman; Mrs."
+    "meaning": "wife; Mrs.; married woman"
   },
   {
     "word": "轻易",
@@ -3697,12 +3697,12 @@
   {
     "word": "抓紧",
     "reading": "zhuā jǐn",
-    "meaning": "to keep a firm grip on; to pay close attention to"
+    "meaning": "to lose no time in (doing sth); to keep a firm grip on"
   },
   {
     "word": "相处",
     "reading": "xiāng chǔ",
-    "meaning": "to be in contact (with sb); to associate"
+    "meaning": "to get along (well, poorly); to interact; to associate"
   },
   {
     "word": "建造",
@@ -3732,7 +3732,7 @@
   {
     "word": "阵",
     "reading": "zhèn",
-    "meaning": "disposition of troops; wave"
+    "meaning": "short period of time; classifier for events or states of short duration"
   },
   {
     "word": "地震",
@@ -3761,8 +3761,8 @@
   },
   {
     "word": "玫瑰",
-    "reading": "méi guī",
-    "meaning": "rugosa rose (shrub) (Rosa rugosa); rose flower"
+    "reading": "méi gui",
+    "meaning": "rose flower; rugosa rose (shrub) (Rosa rugosa)"
   },
   {
     "word": "过度",
@@ -3836,8 +3836,8 @@
   },
   {
     "word": "广",
-    "reading": "yǎn",
-    "meaning": "\"house on a cliff\" radical in Chinese characters (Kangxi radical 53), occurring in 店, 序, 底 etc"
+    "reading": "guǎng",
+    "meaning": "wide; numerous; to spread"
   },
   {
     "word": "宿舍",
@@ -3852,7 +3852,7 @@
   {
     "word": "沉",
     "reading": "chén",
-    "meaning": "to submerge; to immerse"
+    "meaning": "to sink; heavy; deep"
   },
   {
     "word": "善良",
@@ -3907,7 +3907,7 @@
   {
     "word": "伙",
     "reading": "huǒ",
-    "meaning": "meals (abbr. for 食); variant of 伙"
+    "meaning": "classifier for groups of people; companion; partner"
   },
   {
     "word": "最初",
@@ -4066,7 +4066,7 @@
   },
   {
     "word": "不利",
-    "reading": "bù lì",
+    "reading": "búlì",
     "meaning": "unfavorable; disadvantageous"
   },
   {
@@ -4152,7 +4152,7 @@
   {
     "word": "裁判",
     "reading": "cái pàn",
-    "meaning": "judgment; to referee"
+    "meaning": "(sports) umpire; referee; judge"
   },
   {
     "word": "从不",
@@ -4241,7 +4241,7 @@
   },
   {
     "word": "口袋",
-    "reading": "kǒu dài",
+    "reading": "kǒu dai",
     "meaning": "pocket; bag"
   },
   {
@@ -4547,7 +4547,7 @@
   {
     "word": "朵",
     "reading": "duǒ",
-    "meaning": "flower; earlobe"
+    "meaning": "classifier for flowers, clouds etc"
   },
   {
     "word": "成人",
@@ -4666,8 +4666,8 @@
   },
   {
     "word": "浅",
-    "reading": "jiān",
-    "meaning": "sound of moving water"
+    "reading": "qiǎn",
+    "meaning": "shallow; light (color)"
   },
   {
     "word": "犹豫",
@@ -4712,7 +4712,7 @@
   {
     "word": "大厦",
     "reading": "dà shà",
-    "meaning": "(used in the names of grand buildings such as 百老汇大厦 Broadway Mansions (in Shanghai) or 帝国大厦 Empire State Building etc)"
+    "meaning": "tall building; mansion"
   },
   {
     "word": "损害",
@@ -4722,7 +4722,7 @@
   {
     "word": "品质",
     "reading": "pǐn zhì",
-    "meaning": "character; intrinsic quality (of a person)"
+    "meaning": "character; intrinsic quality (of a person); quality (of a product or service, or as in \"quality of life\", \"air quality\" etc)"
   },
   {
     "word": "设立",
@@ -4757,12 +4757,12 @@
   {
     "word": "赔",
     "reading": "péi",
-    "meaning": "to compensate for loss; to indemnify"
+    "meaning": "to compensate for loss; to indemnify; to suffer a financial loss"
   },
   {
     "word": "摘",
     "reading": "zhāi",
-    "meaning": "to take; to borrow"
+    "meaning": "to pick (flowers, fruit etc); to take off (glasses, hat etc)"
   },
   {
     "word": "写作",
@@ -4777,7 +4777,7 @@
   {
     "word": "糟",
     "reading": "zāo",
-    "meaning": "dregs; draff"
+    "meaning": "messy; ruined; rotten"
   },
   {
     "word": "业余",
@@ -4857,7 +4857,7 @@
   {
     "word": "偶然",
     "reading": "ǒu rán",
-    "meaning": "incidentally; occasional"
+    "meaning": "by chance; randomly; occasional"
   },
   {
     "word": "掌声",
@@ -4932,7 +4932,7 @@
   {
     "word": "包裹",
     "reading": "bāo guǒ",
-    "meaning": "to wrap up; to bind up"
+    "meaning": "parcel; package; to wrap up"
   },
   {
     "word": "键",
@@ -4942,7 +4942,7 @@
   {
     "word": "闲",
     "reading": "xián",
-    "meaning": "enclosure; (variant of 闲) idle"
+    "meaning": "unoccupied; leisure"
   },
   {
     "word": "客观",
@@ -5052,7 +5052,7 @@
   {
     "word": "完善",
     "reading": "wán shàn",
-    "meaning": "(of systems, facilities etc) comprehensive; well-developed"
+    "meaning": "to improve; to refine; well-developed"
   },
   {
     "word": "猴子",
@@ -5132,7 +5132,7 @@
   {
     "word": "天上",
     "reading": "tiān shàng",
-    "meaning": "celestial; heavenly"
+    "meaning": "the sky; the heavens"
   },
   {
     "word": "商务",
@@ -5196,8 +5196,8 @@
   },
   {
     "word": "延长",
-    "reading": "Yán cháng",
-    "meaning": "Yanchang county in Yan'an 安, Shaanxi"
+    "reading": "yán cháng",
+    "meaning": "to prolong; to extend"
   },
   {
     "word": "如下",
@@ -5227,7 +5227,7 @@
   {
     "word": "实习",
     "reading": "shí xí",
-    "meaning": "to practice; field work"
+    "meaning": "to intern; internship; field work"
   },
   {
     "word": "性质",
@@ -5447,7 +5447,7 @@
   {
     "word": "优惠",
     "reading": "yōu huì",
-    "meaning": "privilege; favorable (terms)"
+    "meaning": "discount (price); preferential (treatment); favorable (terms)"
   },
   {
     "word": "字母",
@@ -5572,7 +5572,7 @@
   {
     "word": "学术",
     "reading": "xué shù",
-    "meaning": "learning; science"
+    "meaning": "academic; learning"
   },
   {
     "word": "近期",
@@ -5657,7 +5657,7 @@
   {
     "word": "总体",
     "reading": "zǒng tǐ",
-    "meaning": "completely; totally"
+    "meaning": "overall; total; entire"
   },
   {
     "word": "登录",
@@ -5667,7 +5667,7 @@
   {
     "word": "题目",
     "reading": "tí mù",
-    "meaning": "subject; title"
+    "meaning": "exercise or exam question; title; topic"
   },
   {
     "word": "应对",
@@ -5927,7 +5927,7 @@
   {
     "word": "乙",
     "reading": "yǐ",
-    "meaning": "second of the ten Heavenly Stems 干; second in order"
+    "meaning": "second in order; second of the ten Heavenly Stems"
   },
   {
     "word": "电器",
@@ -6002,7 +6002,7 @@
   {
     "word": "自觉",
     "reading": "zì jué",
-    "meaning": "conscious; aware"
+    "meaning": "responsible; predisposed to do the right thing; to be aware of"
   },
   {
     "word": "收看",
@@ -6027,7 +6027,7 @@
   {
     "word": "中介",
     "reading": "zhōng jiè",
-    "meaning": "to act as intermediary; to link"
+    "meaning": "agent; agency; to act as intermediary"
   },
   {
     "word": "看望",
@@ -6047,7 +6047,7 @@
   {
     "word": "亏",
     "reading": "kuī",
-    "meaning": "deficiency; deficit"
+    "meaning": "to lose (money); to be deficient; thanks to"
   },
   {
     "word": "救护车",
@@ -6072,7 +6072,7 @@
   {
     "word": "册",
     "reading": "cè",
-    "meaning": "book; booklet"
+    "meaning": "classifier for books; book; booklet"
   },
   {
     "word": "长度",
@@ -6112,7 +6112,7 @@
   {
     "word": "赏",
     "reading": "shǎng",
-    "meaning": "to bestow (a reward); to give (to an inferior)"
+    "meaning": "to appreciate (beauty); to bestow (a reward)"
   },
   {
     "word": "引进",
@@ -6162,7 +6162,7 @@
   {
     "word": "不得了",
     "reading": "bù dé liǎo",
-    "meaning": "desperately serious; disastrous"
+    "meaning": "extremely; exceedingly; desperately serious"
   },
   {
     "word": "标题",
@@ -6267,7 +6267,7 @@
   {
     "word": "木头",
     "reading": "mù tou",
-    "meaning": "slow-witted; blockhead"
+    "meaning": "wood; log"
   },
   {
     "word": "格外",
@@ -6316,8 +6316,8 @@
   },
   {
     "word": "大爷",
-    "reading": "dà yé",
-    "meaning": "arrogant idler; self-centered show-off"
+    "reading": "dà ye",
+    "meaning": "term of respect for older man; uncle; (coll.) father's older brother"
   },
   {
     "word": "熟人",
@@ -6417,7 +6417,7 @@
   {
     "word": "武术",
     "reading": "wǔ shù",
-    "meaning": "military skill or technique (in former times); all kinds of martial art sports (some claiming spiritual development)"
+    "meaning": "martial art sports; self-defense"
   },
   {
     "word": "开幕式",
@@ -6462,7 +6462,7 @@
   {
     "word": "先后",
     "reading": "xiān hòu",
-    "meaning": "early or late; priority"
+    "meaning": "in succession; one after another; early or late; priority"
   },
   {
     "word": "气球",
@@ -6717,7 +6717,7 @@
   {
     "word": "站台",
     "reading": "zhàn tái",
-    "meaning": "platform (at a railway station); (Tw) (of an influential person) to publicly lend one's support (e.g. for an election candidate)"
+    "meaning": "platform (at a railway station)"
   },
   {
     "word": "跑道",
@@ -6727,7 +6727,7 @@
   {
     "word": "创业",
     "reading": "chuàng yè",
-    "meaning": "to begin an undertaking; to start a major task"
+    "meaning": "to start an enterprise; to begin an undertaking; entrepreneurship"
   },
   {
     "word": "暴雨",
@@ -6761,8 +6761,8 @@
   },
   {
     "word": "雨水",
-    "reading": "Yǔ shuǐ",
-    "meaning": "Yushui or Rain Water, 2nd of the 24 solar terms 二十四节气 19th February-5th March"
+    "reading": "yǔ shuǐ",
+    "meaning": "rainwater; rainfall; rain"
   },
   {
     "word": "旅行社",
@@ -6772,7 +6772,7 @@
   {
     "word": "急诊",
     "reading": "jí zhěn",
-    "meaning": "to give or receive urgent medical treatment; emergency treatment (at a hospital emergency department, or from a doctor on a house call)"
+    "meaning": "emergency treatment (at a hospital emergency department)"
   },
   {
     "word": "柜子",
@@ -6897,7 +6897,7 @@
   {
     "word": "物业",
     "reading": "wù yè",
-    "meaning": "property; real estate"
+    "meaning": "property management; property; real estate"
   },
   {
     "word": "游览",
@@ -7436,8 +7436,8 @@
   },
   {
     "word": "没法儿",
-    "reading": "méifǎr5",
-    "meaning": "Can't"
+    "reading": "méi fǎ r",
+    "meaning": "can't do anything about it; there's no way that ..."
   },
   {
     "word": "电子版",

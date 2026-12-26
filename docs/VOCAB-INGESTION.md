@@ -1,9 +1,21 @@
 # Vocabulary ingestion — the `forms[0]` incident, and the architecture that replaces it
 
-**Status: diagnosis and design only.** Nothing in this document has been
-implemented. No vocabulary row has been added, changed or reseeded, and no
-`source_id` has been backfilled. The measurement and prevention layer shipped
-first, deliberately, so that a reseed can be verified rather than trusted.
+**Status, 2026-12-26: step 1 is built, and the wrong cards are corrected in data.**
+
+- `src/hskBuild.js` `pickForm` ranks the forms (§3.1) instead of taking the
+  first one, with tests on multi-form entries.
+- The 397 cards that taught the wrong sense or reading are corrected in
+  `data/vocabulary-corrections.chinese.json`, each with its CC-CEDICT quote.
+  `node build-vocab-corrections.mjs` turns that file into the migration
+  `20261224150000_correct_vocabulary_senses.sql`, the seed lists
+  `data/hsk3-6.json` and the list a Chinese reader checks,
+  [`VOCAB-CORRECTIONS-REVIEW.md`](VOCAB-CORRECTIONS-REVIEW.md). The migration
+  waits for the owner's approval.
+- `build-hsk-vocab.mjs` applies the same file last, so a rebuild cannot bring
+  the wrong senses back.
+
+Still only a design: the 192 missing words, `readings jsonb` and `source_id`
+(steps 2 to 8 below).
 
 ---
 
@@ -173,8 +185,8 @@ card rows. Until then, §3.2's single-row design is the safe one.
 
 Each step is verifiable before the next begins.
 
-1. **Fix `hskEntryToRow`** (§3.1) plus tests with genuinely multi-form fixtures —
-   the current fixture factory cannot express one. No DB access.
+1. ✅ **Fix `hskEntryToRow`** (§3.1) plus tests with genuinely multi-form fixtures.
+   Done 2026-12-26 (`pickForm`). No DB access.
 2. **Rebuild the artifacts** and diff `data/hsk{3,4,5,6}.json`. The diff is the
    review: it should add ~190 words and change ~149 readings, and every change
    should be explicable from the upstream entry.

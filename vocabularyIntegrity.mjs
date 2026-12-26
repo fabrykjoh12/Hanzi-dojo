@@ -16,6 +16,8 @@
 // Pure on purpose. Every predicate here takes rows and returns violations, so
 // the logic is testable without a database — the script does the fetching.
 
+import { isDegenerateMeaning } from './src/hskBuild.js'
+
 export const CHECK_CONTRACT = 'fab36-vocab-integrity@1'
 
 // ── Small shared helpers ────────────────────────────────────────────────────
@@ -81,6 +83,16 @@ export function syllableCount(reading) {
 }
 
 const blank = (v) => v == null || String(v).trim() === ''
+
+// Curriculum words whose dictionary reading is rightly capitalised: names of
+// places, languages, holidays and institutions. Anything else that starts with a
+// capital is the sign HD-AUD-006 left behind, a card teaching the surname or the
+// town that shares its characters (成功 "Chenggong town"). Adding a word here
+// says somebody looked at it.
+export const NAMES = new Set([
+  '汉语', '汉字', '中文', '中国', '西方', '东方', '东北', '亚洲', '互联网', '摄氏度', '京剧',
+  '欧洲', '中华民族', '除夕', '国庆', '元旦', '中医', '中华', '联合国',
+])
 
 // ── The checks ──────────────────────────────────────────────────────────────
 //
@@ -378,6 +390,40 @@ export const DIRECTIONAL_CHECKS = [
     collect: ({ vocabulary = [] }) => vocabulary
       .filter(row => /(^|[^\u4e00-\u9fff])[\u4e00-\u9fff]([^\u4e00-\u9fff]|$)/.test(row.meaning || ''))
       .map(row => ({ id: row.id, detail: row.word + ': ' + String(row.meaning).slice(0, 60) })),
+  },
+  {
+    id: 'proper-noun-reading',
+    describe: 'a capitalised reading belongs to a word that really is a name',
+    collect: ({ vocabulary = [] }) => vocabulary
+      .filter((row) => {
+        const first = String(row.reading || '').trim().slice(0, 1)
+        return first !== first.toLowerCase() && !NAMES.has(row.word)
+      })
+      .map(row => ({ id: row.id, detail: row.word + ': ' + row.reading + ', ' + String(row.meaning).slice(0, 60) })),
+  },
+  {
+    id: 'degenerate-sense',
+    describe: 'no sense on a card is only a surname, a "variant of" or a "see" reference',
+    collect: ({ vocabulary = [] }) => vocabulary
+      .filter(row => !blank(row.meaning) && String(row.meaning).split(';').some(isDegenerateMeaning))
+      .map(row => ({ id: row.id, detail: row.word + ': ' + String(row.meaning).slice(0, 60) })),
+  },
+  {
+    id: 'cut-off-meaning',
+    describe: 'no meaning stops in the middle of a parenthesis',
+    collect: ({ vocabulary = [] }) => vocabulary
+      .filter((row) => {
+        const text = String(row.meaning || '')
+        return text.split('(').length !== text.split(')').length
+      })
+      .map(row => ({ id: row.id, detail: row.word + ': ' + String(row.meaning).slice(-60) })),
+  },
+  {
+    id: 'example-without-word',
+    describe: 'an example sentence contains the word it is the example for',
+    collect: ({ vocabulary = [] }) => vocabulary
+      .filter(row => !blank(row.example_sentence) && !String(row.example_sentence).includes(row.word))
+      .map(row => ({ id: row.id, detail: row.word + ': ' + String(row.example_sentence).slice(0, 60) })),
   },
   {
     id: 'reading-has-digit',

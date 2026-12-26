@@ -2,7 +2,7 @@
   {
     "word": "而",
     "reading": "ér",
-    "meaning": "and; as well as"
+    "meaning": "and; but (not); yet (not)"
   },
   {
     "word": "将",
@@ -17,7 +17,7 @@
   {
     "word": "并",
     "reading": "bìng",
-    "meaning": "and; furthermore"
+    "meaning": "and; (not) at all; furthermore"
   },
   {
     "word": "之",
@@ -32,7 +32,7 @@
   {
     "word": "不过",
     "reading": "bù guò",
-    "meaning": "only; merely"
+    "meaning": "but; however; only"
   },
   {
     "word": "所有",
@@ -61,8 +61,8 @@
   },
   {
     "word": "场",
-    "reading": "cháng",
-    "meaning": "threshing floor; classifier for events and happenings: spell, episode, bout"
+    "reading": "chǎng",
+    "meaning": "classifier for sporting or recreational activities; stage"
   },
   {
     "word": "心",
@@ -96,13 +96,13 @@
   },
   {
     "word": "美",
-    "reading": "Měi",
-    "meaning": "(bound form) the Americas (abbr. for 洲); (bound form) USA (abbr. for 美国)"
+    "reading": "měi",
+    "meaning": "beautiful; very satisfactory; good"
   },
   {
     "word": "通过",
     "reading": "tōng guò",
-    "meaning": "to pass through; to get through; to adopt (a resolution); to pass (legislation)"
+    "meaning": "to pass through; to pass (a test); by means of"
   },
   {
     "word": "无",
@@ -111,13 +111,13 @@
   },
   {
     "word": "一切",
-    "reading": "yī qiè",
+    "reading": "yíqiè",
     "meaning": "everything; every"
   },
   {
     "word": "由",
     "reading": "yóu",
-    "meaning": "to follow; from"
+    "meaning": "by; from; (before a noun and a verb) it is for ... to ..."
   },
   {
     "word": "任何",
@@ -126,8 +126,8 @@
   },
   {
     "word": "结果",
-    "reading": "jiē guǒ",
-    "meaning": "to bear fruit"
+    "reading": "jié guǒ",
+    "meaning": "result; outcome; as a result"
   },
   {
     "word": "此",
@@ -152,7 +152,7 @@
   {
     "word": "作为",
     "reading": "zuò wéi",
-    "meaning": "one's conduct; deed"
+    "meaning": "as (in the capacity of); to act as; to view as"
   },
   {
     "word": "队",
@@ -177,7 +177,7 @@
   {
     "word": "表现",
     "reading": "biǎo xiàn",
-    "meaning": "to show; to show off"
+    "meaning": "to show; performance (at work etc); behavior"
   },
   {
     "word": "进入",
@@ -196,18 +196,18 @@
   },
   {
     "word": "成功",
-    "reading": "Chéng gōng",
-    "meaning": "Chenggong or Chengkung town in Taitung County 台东县, southeast Taiwan"
+    "reading": "chénggōng",
+    "meaning": "to succeed; success; successful"
   },
   {
     "word": "之间",
     "reading": "zhī jiān",
-    "meaning": "(after a noun) between; among; amid; (used after certain bisyllabic words to form expressions indicating a short period of time, e.g. 弹指之间)"
+    "meaning": "(after a noun) between; among; amid"
   },
   {
     "word": "道",
     "reading": "dào",
-    "meaning": "road; path"
+    "meaning": "road; path; classifier for long thin things (rivers, cracks, shadows etc)"
   },
   {
     "word": "甚至",
@@ -321,8 +321,8 @@
   },
   {
     "word": "片",
-    "reading": "piān",
-    "meaning": "disk; sheet"
+    "reading": "piàn",
+    "meaning": "thin piece; a slice; classifier for slices"
   },
   {
     "word": "同时",
@@ -332,12 +332,12 @@
   {
     "word": "自",
     "reading": "zì",
-    "meaning": "self; oneself"
+    "meaning": "from; since; oneself"
   },
   {
     "word": "拍",
     "reading": "pāi",
-    "meaning": "to pat; to clap"
+    "meaning": "to take (a photo); to shoot (a film); to pat"
   },
   {
     "word": "整个",
@@ -387,7 +387,7 @@
   {
     "word": "活动",
     "reading": "huó dòng",
-    "meaning": "to exercise; to move about"
+    "meaning": "(outdoor etc) activity; event; to exercise"
   },
   {
     "word": "考虑",
@@ -397,12 +397,12 @@
   {
     "word": "份",
     "reading": "fèn",
-    "meaning": "classifier for gifts, newspaper, magazine, papers, reports, contracts etc; variant of 分"
+    "meaning": "classifier for gifts, newspaper, magazine, papers, reports, contracts etc"
   },
   {
     "word": "重",
-    "reading": "chóng",
-    "meaning": "to repeat; repetition"
+    "reading": "zhòng",
+    "meaning": "heavy; serious; to attach importance to"
   },
   {
     "word": "信息",
@@ -432,7 +432,7 @@
   {
     "word": "首",
     "reading": "shǒu",
-    "meaning": "head; chief"
+    "meaning": "classifier for poems, songs etc; first (occasion, thing etc); head"
   },
   {
     "word": "任务",
@@ -452,12 +452,12 @@
   {
     "word": "按",
     "reading": "àn",
-    "meaning": "to press; to push"
+    "meaning": "to press; according to; to push"
   },
   {
     "word": "台",
-    "reading": "Tái",
-    "meaning": "Taiwan (abbr.); surname Tai"
+    "reading": "tái",
+    "meaning": "platform; stage; classifier for vehicles or machines"
   },
   {
     "word": "算",
@@ -506,18 +506,18 @@
   },
   {
     "word": "克",
-    "reading": "Kè",
-    "meaning": "abbr. for 克罗地亚, Croatia; (Tw) abbr. for 克罗埃西亚, Croatia"
+    "reading": "kè",
+    "meaning": "gram; to overcome; to restrain"
   },
   {
     "word": "到底",
     "reading": "dào dǐ",
-    "meaning": "finally; in the end"
+    "meaning": "after all; in the end; to the end"
   },
   {
     "word": "装",
     "reading": "zhuāng",
-    "meaning": "adornment; to adorn"
+    "meaning": "to pack; to install; to pretend"
   },
   {
     "word": "感谢",
@@ -527,7 +527,7 @@
   {
     "word": "座",
     "reading": "zuò",
-    "meaning": "seat; base"
+    "meaning": "classifier for large immovable objects such as buildings; seat"
   },
   {
     "word": "好好",
@@ -582,12 +582,12 @@
   {
     "word": "原来",
     "reading": "yuán lái",
-    "meaning": "original; former"
+    "meaning": "so, actually, as it turns out; originally; original"
   },
   {
     "word": "约",
-    "reading": "yāo",
-    "meaning": "to weigh in a balance or on a scale"
+    "reading": "yuē",
+    "meaning": "to make an appointment; to invite; approximately"
   },
   {
     "word": "光",
@@ -626,8 +626,8 @@
   },
   {
     "word": "底",
-    "reading": "de",
-    "meaning": "(equivalent to 的 as possessive particle)"
+    "reading": "dǐ",
+    "meaning": "bottom; base; (suffix) end of a year or month"
   },
   {
     "word": "确实",
@@ -746,8 +746,8 @@
   },
   {
     "word": "弄",
-    "reading": "lòng",
-    "meaning": "lane; alley"
+    "reading": "nòng",
+    "meaning": "to do; to fix; to play with"
   },
   {
     "word": "赢",
@@ -757,12 +757,12 @@
   {
     "word": "作用",
     "reading": "zuò yòng",
-    "meaning": "to act on; to affect"
+    "meaning": "effect; function; to act on"
   },
   {
     "word": "满",
-    "reading": "Mǎn",
-    "meaning": "Manchu ethnic group"
+    "reading": "mǎn",
+    "meaning": "full; to fill; satisfied"
   },
   {
     "word": "说明",
@@ -907,12 +907,12 @@
   {
     "word": "加油",
     "reading": "jiā yóu",
-    "meaning": "to add oil; to top up with gas"
+    "meaning": "(fig.) to make an extra effort; to cheer sb on; to top up with gas"
   },
   {
     "word": "省",
     "reading": "shěng",
-    "meaning": "to save; to economize; to be frugal; to omit; to delete; to leave out"
+    "meaning": "province; to save; to economize"
   },
   {
     "word": "仅",
@@ -1002,7 +1002,7 @@
   {
     "word": "规定",
     "reading": "guī dìng",
-    "meaning": "to stipulate; to specify; to prescribe; to fix (a price); to set (a quota); regulations; rules; provisions; stipulations"
+    "meaning": "to stipulate; to specify; regulations; rules"
   },
   {
     "word": "于是",
@@ -1012,7 +1012,7 @@
   {
     "word": "产生",
     "reading": "chǎn shēng",
-    "meaning": "to arise; to come into being; to come about; to give rise to; to bring into being; to bring about; to produce; to engender; to generate"
+    "meaning": "to arise; to come about; to give rise to; to produce; to generate"
   },
   {
     "word": "通",
@@ -1117,12 +1117,12 @@
   {
     "word": "共",
     "reading": "gòng",
-    "meaning": "common; general"
+    "meaning": "altogether; together; common"
   },
   {
     "word": "棒",
     "reading": "bàng",
-    "meaning": "stick; club"
+    "meaning": "wonderful; strong; stick"
   },
   {
     "word": "图",
@@ -1146,7 +1146,7 @@
   },
   {
     "word": "不断",
-    "reading": "bù duàn",
+    "reading": "búduàn",
     "meaning": "unceasing; uninterrupted"
   },
   {
@@ -1237,7 +1237,7 @@
   {
     "word": "整",
     "reading": "zhěng",
-    "meaning": "exactly; in good order"
+    "meaning": "complete; entire; (before or after number + measure word) exactly"
   },
   {
     "word": "标准",
@@ -1287,7 +1287,7 @@
   {
     "word": "表",
     "reading": "biǎo",
-    "meaning": "exterior surface; family relationship via females"
+    "meaning": "watch (timepiece); a form; a table (listing information)"
   },
   {
     "word": "空",
@@ -1297,7 +1297,7 @@
   {
     "word": "左右",
     "reading": "zuǒ yòu",
-    "meaning": "left and right; nearby"
+    "meaning": "approximately; left and right; to influence"
   },
   {
     "word": "效果",
@@ -1341,8 +1341,8 @@
   },
   {
     "word": "重点",
-    "reading": "chóng diǎn",
-    "meaning": "to recount (e.g. results of election); to re-evaluate"
+    "reading": "zhòng diǎn",
+    "meaning": "important point; focus; key (project etc)"
   },
   {
     "word": "作品",
@@ -1351,8 +1351,8 @@
   },
   {
     "word": "嗯",
-    "reading": "ēn",
-    "meaning": "(a groaning sound)"
+    "reading": "èn",
+    "meaning": "OK, yeah"
   },
   {
     "word": "倍",
@@ -1362,7 +1362,7 @@
   {
     "word": "准",
     "reading": "zhǔn",
-    "meaning": "to allow; to grant"
+    "meaning": "accurate; to allow"
   },
   {
     "word": "醒",
@@ -1431,8 +1431,8 @@
   },
   {
     "word": "落",
-    "reading": "là",
-    "meaning": "to leave out; to be missing"
+    "reading": "luò",
+    "meaning": "to fall or drop; (of the sun) to set; to lag or fall behind"
   },
   {
     "word": "著名",
@@ -1522,7 +1522,7 @@
   {
     "word": "证",
     "reading": "zhèng",
-    "meaning": "to admonish; variant of 证"
+    "meaning": "certificate; proof; to prove"
   },
   {
     "word": "不得不",
@@ -1547,7 +1547,7 @@
   {
     "word": "演",
     "reading": "yǎn",
-    "meaning": "to develop; to evolve"
+    "meaning": "to perform (a play etc); to stage (a show)"
   },
   {
     "word": "错过",
@@ -1557,7 +1557,7 @@
   {
     "word": "顿",
     "reading": "dùn",
-    "meaning": "to stop; to pause"
+    "meaning": "classifier for meals, beatings, scoldings etc: time, bout, spell, meal"
   },
   {
     "word": "吸引",
@@ -1612,7 +1612,7 @@
   {
     "word": "态度",
     "reading": "tài du",
-    "meaning": "manner; bearing"
+    "meaning": "attitude; manner; approach"
   },
   {
     "word": "周围",
@@ -1632,7 +1632,7 @@
   {
     "word": "幅",
     "reading": "fú",
-    "meaning": "width; roll"
+    "meaning": "classifier for textiles or pictures; width"
   },
   {
     "word": "数字",
@@ -1692,7 +1692,7 @@
   {
     "word": "既",
     "reading": "jì",
-    "meaning": "already; since"
+    "meaning": "both... (and...); since; already"
   },
   {
     "word": "味道",
@@ -1702,7 +1702,7 @@
   {
     "word": "千万",
     "reading": "qiān wàn",
-    "meaning": "ten million; countless"
+    "meaning": "one must by all means; ten million; countless"
   },
   {
     "word": "距离",
@@ -1712,7 +1712,7 @@
   {
     "word": "轻松",
     "reading": "qīng sōng",
-    "meaning": "light; gentle"
+    "meaning": "relaxed; effortless; to relax"
   },
   {
     "word": "毕业",
@@ -1722,7 +1722,7 @@
   {
     "word": "怀疑",
     "reading": "huái yí",
-    "meaning": "to doubt (sth); to be skeptical of"
+    "meaning": "to doubt (sth); to suspect that"
   },
   {
     "word": "食物",
@@ -1747,7 +1747,7 @@
   {
     "word": "究竟",
     "reading": "jiū jìng",
-    "meaning": "to go to the bottom of a matter; after all"
+    "meaning": "after all; (in an interrogative sentence) finally; outcome"
   },
   {
     "word": "轻",
@@ -1787,12 +1787,12 @@
   {
     "word": "全球",
     "reading": "quán qiú",
-    "meaning": "entire; total"
+    "meaning": "the whole world; worldwide; global"
   },
   {
     "word": "困",
     "reading": "kùn",
-    "meaning": "to trap; to surround"
+    "meaning": "sleepy; to trap"
   },
   {
     "word": "符合",
@@ -1832,7 +1832,7 @@
   {
     "word": "厉害",
     "reading": "lì hai",
-    "meaning": "(used to describe sb or sth that makes a very strong impression, whether favorable or unfavorable) terrible; intense"
+    "meaning": "amazing; awesome; severe"
   },
   {
     "word": "尊重",
@@ -1901,7 +1901,7 @@
   },
   {
     "word": "不必",
-    "reading": "bù bì",
+    "reading": "búbì",
     "meaning": "need not; does not have to"
   },
   {
@@ -1986,8 +1986,8 @@
   },
   {
     "word": "生意",
-    "reading": "shēng yì",
-    "meaning": "life force; vitality"
+    "reading": "shēng yi",
+    "meaning": "business"
   },
   {
     "word": "赶",
@@ -2087,7 +2087,7 @@
   {
     "word": "响",
     "reading": "xiǎng",
-    "meaning": "echo; sound"
+    "meaning": "to ring; loud; to make a sound"
   },
   {
     "word": "收入",
@@ -2097,7 +2097,7 @@
   {
     "word": "恐怕",
     "reading": "kǒng pà",
-    "meaning": "fear; to dread"
+    "meaning": "I'm afraid that...; perhaps; maybe"
   },
   {
     "word": "仔细",
@@ -2122,7 +2122,7 @@
   {
     "word": "专门",
     "reading": "zhuān mén",
-    "meaning": "specialist; specialized"
+    "meaning": "specially; specifically; specialized"
   },
   {
     "word": "脱",
@@ -2141,8 +2141,8 @@
   },
   {
     "word": "厂",
-    "reading": "hǎn",
-    "meaning": "\"cliff\" radical in Chinese characters (Kangxi radical 27), occurring in 原, 历, 压 etc"
+    "reading": "chǎng",
+    "meaning": "factory; (industrial) plant"
   },
   {
     "word": "苦",
@@ -2171,8 +2171,8 @@
   },
   {
     "word": "说法",
-    "reading": "shuō fǎ",
-    "meaning": "to expound Buddhist teachings"
+    "reading": "shuō fa",
+    "meaning": "way of speaking; wording; statement"
   },
   {
     "word": "公共",
@@ -2217,12 +2217,12 @@
   {
     "word": "再说",
     "reading": "zài shuō",
-    "meaning": "to say again; to put off a discussion until later"
+    "meaning": "what's more; besides; to put off a discussion until later"
   },
   {
     "word": "土",
-    "reading": "Tǔ",
-    "meaning": "Tu (ethnic group); surname Tu"
+    "reading": "tǔ",
+    "meaning": "earth; dust; unsophisticated"
   },
   {
     "word": "尤其",
@@ -2247,7 +2247,7 @@
   {
     "word": "博士",
     "reading": "bó shì",
-    "meaning": "doctor; court academician (in feudal China)"
+    "meaning": "doctor (as an academic degree)"
   },
   {
     "word": "故意",
@@ -2311,8 +2311,8 @@
   },
   {
     "word": "弹",
-    "reading": "dàn",
-    "meaning": "crossball; bullet"
+    "reading": "tán",
+    "meaning": "to play (a string instrument); to pluck (a string); to flick"
   },
   {
     "word": "有趣",
@@ -2331,8 +2331,8 @@
   },
   {
     "word": "好处",
-    "reading": "hǎo chǔ",
-    "meaning": "easy to get along with"
+    "reading": "hǎo chu",
+    "meaning": "benefit; advantage; merit"
   },
   {
     "word": "庆祝",
@@ -2357,7 +2357,7 @@
   {
     "word": "家长",
     "reading": "jiā zhǎng",
-    "meaning": "head of a household; family head"
+    "meaning": "parent or guardian of a child; head of a household"
   },
   {
     "word": "将来",
@@ -2437,7 +2437,7 @@
   {
     "word": "流行",
     "reading": "liú xíng",
-    "meaning": "(of a contagious disease etc) to spread; to propagate"
+    "meaning": "(of a style of clothing, song etc) popular; fashionable"
   },
   {
     "word": "支付",
@@ -2461,8 +2461,8 @@
   },
   {
     "word": "答",
-    "reading": "dā",
-    "meaning": "bound form having the same meaning as the free word 答, used in 答应, 理 etc"
+    "reading": "dá",
+    "meaning": "to answer; to reply; to respond"
   },
   {
     "word": "原谅",
@@ -2577,7 +2577,7 @@
   {
     "word": "订",
     "reading": "dìng",
-    "meaning": "to agree; to conclude"
+    "meaning": "to order; to subscribe to (a newspaper etc); to draw up"
   },
   {
     "word": "早晨",
@@ -2726,8 +2726,8 @@
   },
   {
     "word": "友好",
-    "reading": "Yǒu hǎo",
-    "meaning": "Youhao district of Yichun city 市, Heilongjiang"
+    "reading": "yǒu hǎo",
+    "meaning": "friendly; amicable"
   },
   {
     "word": "聚",
@@ -2767,7 +2767,7 @@
   {
     "word": "云",
     "reading": "yún",
-    "meaning": "(classical) to say"
+    "meaning": "cloud"
   },
   {
     "word": "青年",
@@ -2887,7 +2887,7 @@
   {
     "word": "高速",
     "reading": "gāo sù",
-    "meaning": "high speed; expressway (abbr. for 路)"
+    "meaning": "high speed; expressway (abbr. for 高速公路)"
   },
   {
     "word": "观看",
@@ -2912,7 +2912,7 @@
   {
     "word": "功夫",
     "reading": "gōng fu",
-    "meaning": "skill; art"
+    "meaning": "kung fu; skill; effort"
   },
   {
     "word": "少年",
@@ -2952,7 +2952,7 @@
   {
     "word": "约会",
     "reading": "yuē huì",
-    "meaning": "appointment; engagement"
+    "meaning": "date; appointment; to arrange to meet"
   },
   {
     "word": "商品",
@@ -3141,8 +3141,8 @@
   },
   {
     "word": "凉",
-    "reading": "Liáng",
-    "meaning": "the five Liang of the Sixteen Kingdoms, namely: Former Liang 前凉 (314-376), Later Liang 后凉 (386-403), Northern Liang 北凉 (398-439), Southern Liang 南凉 (397-414), Western Liang 西凉 (400-421)"
+    "reading": "liáng",
+    "meaning": "cool; cold"
   },
   {
     "word": "球迷",
@@ -3192,7 +3192,7 @@
   {
     "word": "粗",
     "reading": "cū",
-    "meaning": "coarse; rough"
+    "meaning": "(of sth long) wide; thick; (of sth granular) coarse"
   },
   {
     "word": "身份证",
@@ -3281,8 +3281,8 @@
   },
   {
     "word": "教学",
-    "reading": "jiāo xué",
-    "meaning": "to teach (as a professor)"
+    "reading": "jiào xué",
+    "meaning": "teaching; instruction"
   },
   {
     "word": "座位",
@@ -3467,7 +3467,7 @@
   {
     "word": "琴",
     "reading": "qín",
-    "meaning": "guqin 琴 (a type of zither); musical instrument in general"
+    "meaning": "guqin (a type of zither); musical instrument in general"
   },
   {
     "word": "日常",
@@ -3591,8 +3591,8 @@
   },
   {
     "word": "孙子",
-    "reading": "Sūn zǐ",
-    "meaning": "Sun Tzu, also known as Sun Wu 孙武 (c. 500 BC, dates of birth and death uncertain), general, strategist and philosopher of the Spring and Autumn Period (700-475 BC), believed to be the author of the “Art of War” 孙子兵法, one of the Seven Military Classics of ancient China 武经七书"
+    "reading": "sūn zi",
+    "meaning": "grandson; son's son"
   },
   {
     "word": "优点",
@@ -3711,8 +3711,8 @@
   },
   {
     "word": "大夫",
-    "reading": "dà fū",
-    "meaning": "senior official (in imperial China)"
+    "reading": "dài fu",
+    "meaning": "doctor; physician"
   },
   {
     "word": "准时",
@@ -3727,7 +3727,7 @@
   {
     "word": "前后",
     "reading": "qián hòu",
-    "meaning": "around; from beginning to end"
+    "meaning": "around; from beginning to end; front and rear"
   },
   {
     "word": "得意",
@@ -3891,8 +3891,8 @@
   },
   {
     "word": "树林",
-    "reading": "Shù lín",
-    "meaning": "Shulin city in New Taipei City 市, Taiwan"
+    "reading": "shù lín",
+    "meaning": "woods; grove; forest"
   },
   {
     "word": "高于",
@@ -3946,8 +3946,8 @@
   },
   {
     "word": "咳",
-    "reading": "hāi",
-    "meaning": "sound of sighing; (interjection expressing surprise, sorrow, regret, disappointment etc) oh"
+    "reading": "ké",
+    "meaning": "cough"
   },
   {
     "word": "体温",
@@ -4037,7 +4037,7 @@
   {
     "word": "打印",
     "reading": "dǎ yìn",
-    "meaning": "to affix a seal; to stamp"
+    "meaning": "to print out (with a printer)"
   },
   {
     "word": "背包",
@@ -4062,7 +4062,7 @@
   {
     "word": "体检",
     "reading": "tǐ jiǎn",
-    "meaning": "abbr. for 体格检查"
+    "meaning": "physical examination; health checkup"
   },
   {
     "word": "听众",
@@ -4252,7 +4252,7 @@
   {
     "word": "高考",
     "reading": "gāo kǎo",
-    "meaning": "college entrance exam (especially as abbr. for 普通高等学校招生全国统一考试); (Tw) entrance exam for senior government service posts (abbr. for 公务人员高等考试)"
+    "meaning": "college entrance exam"
   },
   {
     "word": "低价",
@@ -4332,7 +4332,7 @@
   {
     "word": "交警",
     "reading": "jiāo jǐng",
-    "meaning": "traffic police (abbr. for 察)"
+    "meaning": "traffic police"
   },
   {
     "word": "健身房",
@@ -4392,7 +4392,7 @@
   {
     "word": "白酒",
     "reading": "bái jiǔ",
-    "meaning": "baijiu, a spirit usually distilled from sorghum; (Tw) white wine (abbr. for 酒)"
+    "meaning": "baijiu, a spirit usually distilled from sorghum"
   },
   {
     "word": "景点",
@@ -4577,7 +4577,7 @@
   {
     "word": "差点儿",
     "reading": "chà diǎn r",
-    "meaning": "erhua variant of 差点; almost"
+    "meaning": "almost; nearly"
   },
   {
     "word": "粗心",
@@ -4592,7 +4592,7 @@
   {
     "word": "起到",
     "reading": "qǐ dào",
-    "meaning": "(in an expression of the form 起到…用) to have (a (motivating etc) effect); to play (a (stabilizing etc) role)"
+    "meaning": "to have (an effect); to play (a role)"
   },
   {
     "word": "笔试",
@@ -4637,7 +4637,7 @@
   {
     "word": "干活儿",
     "reading": "gàn huó r",
-    "meaning": "erhua variant of 干活; (coll.) to work"
+    "meaning": "to work; to be employed"
   },
   {
     "word": "短信",

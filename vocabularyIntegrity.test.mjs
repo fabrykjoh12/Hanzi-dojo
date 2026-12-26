@@ -290,6 +290,32 @@ describe('each directional check fires on the defect and only on the defect', ()
     expect(fires('reading-has-digit', { vocabulary: [row()] })).toBe(0)
   })
 
+  it('proper-noun-reading catches a card that teaches a place or a surname, not a real name', () => {
+    expect(fires('proper-noun-reading', { vocabulary: [row({ word: '成功', reading: 'Chéng gōng' })] })).toBe(1)
+    expect(fires('proper-noun-reading', { vocabulary: [row({ word: '欧洲', reading: 'Ōu zhōu' })] })).toBe(0)
+    expect(fires('proper-noun-reading', { vocabulary: [row(), row({ reading: '' })] })).toBe(0)
+  })
+
+  it('degenerate-sense catches a surname or a cross-reference wherever it stands on the card', () => {
+    expect(fires('degenerate-sense', { vocabulary: [row({ meaning: 'surname Hao' })] })).toBe(1)
+    expect(fires('degenerate-sense', { vocabulary: [row({ meaning: 'good; variant of 好' })] })).toBe(1)
+    expect(fires('degenerate-sense', { vocabulary: [row({ meaning: 'to see; good' })] })).toBe(0)
+    // A blank meaning is the HARD tier's business, and is not counted twice.
+    expect(fires('degenerate-sense', { vocabulary: [row({ meaning: '' })] })).toBe(0)
+  })
+
+  it('cut-off-meaning catches a meaning that stops inside a parenthesis', () => {
+    expect(fires('cut-off-meaning', { vocabulary: [row({ meaning: 'with, and, (heel, to follow' })] })).toBe(1)
+    expect(fires('cut-off-meaning', { vocabulary: [row({ meaning: 'old (of people); (fig.) old' })] })).toBe(0)
+  })
+
+  it('example-without-word catches an example for some other word', () => {
+    expect(fires('example-without-word', { vocabulary: [row({ word: '二', example_sentence: '我有两个姐姐。' })] })).toBe(1)
+    expect(fires('example-without-word', { vocabulary: [row({ word: '二', example_sentence: '一，二，三！' })] })).toBe(0)
+    // No example is a gap, not a wrong example.
+    expect(fires('example-without-word', { vocabulary: [row({ example_sentence: null })] })).toBe(0)
+  })
+
   it('is not asked to count level-null rows, because a learner can create them', () => {
     // dict_add_to_deck inserts `level null, sort_order 0` for any dictionary
     // word a learner taps to save, from three shipped screens. Counting rows of

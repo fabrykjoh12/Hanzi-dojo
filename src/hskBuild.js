@@ -26,16 +26,42 @@ export function isDegenerateMeaning(meaning) {
     || /^\((onom\.?|phonetic|particle)\)/.test(m)
 }
 
+// The dictionary form a card should teach. Upstream keeps one form per reading
+// and lists them in dictionary order, so the FIRST one is as likely to be a
+// surname, a place name or a rare reading as the word a learner needs: 加
+// "Canada", 页 xié "head", 现代 "Hyundai". Rank them instead:
+//
+//   1. a form with no usable sense is out;
+//   2. a proper noun (capitalised pinyin) loses to an ordinary word;
+//   3. the form with the most usable senses wins;
+//   4. a tie keeps upstream order.
+//
+// This is right most of the time, not every time: 更 gēng and 差 chā have as
+// many senses as the reading everybody uses. A person decides those, in
+// data/vocabulary-corrections.chinese.json, and build-hsk-vocab.mjs applies that
+// file after this one.
+export function pickForm(forms) {
+  const ranked = (Array.isArray(forms) ? forms : [])
+    .map((form) => {
+      const reading = (form?.transcriptions?.pinyin || '').trim()
+      const senses = (Array.isArray(form?.meanings) ? form.meanings : [])
+        .filter(sense => !isDegenerateMeaning(sense))
+      const proper = reading !== '' && reading[0] !== reading[0].toLowerCase()
+      return { reading, senses, proper }
+    })
+    .filter(form => form.reading && form.senses.length)
+  // Array.prototype.sort is stable, so equal forms stay in upstream order.
+  ranked.sort((a, b) => (a.proper - b.proper) || (b.senses.length - a.senses.length))
+  return ranked[0] || null
+}
+
 // One dataset entry → a seed row { word, reading, meaning }, or null if it's
-// missing any of the three, or its only meaning is degenerate (unusable).
+// missing any of the three, or no form of it has a usable sense.
 export function hskEntryToRow(entry) {
   const word = (entry?.simplified || '').trim()
-  const form = (entry?.forms || [])[0]
-  const reading = (form?.transcriptions?.pinyin || '').trim()
-  const meaning = cleanHskMeaning(form?.meanings)
-  if (!word || !reading || !meaning) return null
-  if (isDegenerateMeaning(meaning)) return null
-  return { word, reading, meaning }
+  const form = pickForm(entry?.forms)
+  if (!word || !form) return null
+  return { word, reading: form.reading, meaning: cleanHskMeaning(form.senses) }
 }
 
 // The dataset carries THREE band assignments per word, and picking the wrong
