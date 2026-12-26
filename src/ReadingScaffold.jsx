@@ -5,6 +5,7 @@ import { SPEED_RATES } from './readAlong'
 import { useIsMobile } from './useIsMobile'
 import { Sliders, X, Eye, EyeOff } from 'lucide-react'
 import { trapDialogFocus } from './dialogFocus'
+import { useBackHandler } from './useBackHandler'
 
 // Per-word reading scaffolding, shared by the paced / chat / scene readers.
 // The DECISION of whether a word shows its reading lives in storyReading.js
@@ -120,6 +121,8 @@ export function ReadingSettings({ mode, setMode, language, accent, onOpenChange,
     setOpen(false)
     if (btnRef.current) btnRef.current.focus()
   }
+
+  useBackHandler(open, close)
 
   // Report open/closed so a reader can suspend its tap-to-advance while the
   // panel is up — a tap meant for the settings must never turn the page.

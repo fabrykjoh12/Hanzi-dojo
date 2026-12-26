@@ -68,6 +68,9 @@ columns all exist — older "pending migration" doc entries were stale.
 - [x] **Android hardware back button — DONE 2026-08-07**
       (`NativeShellBridge` + `backAction()`: history back → Home → exit only
       from Home; tested).
+      Extended 2026-12-26 (HD-AUD-012): the router only knows screens with a
+      URL, so wizard steps, sign-in, the tour, every sheet and a level test now
+      take the press first (`src/backStack.js`, `useBackHandler`).
 - [ ] **Keyboard**: `@capacitor/keyboard` resize mode checked against the
       fixed-height flashcard and writing screens.
 - [ ] **External links** (Discord, attribution links) open the system browser,

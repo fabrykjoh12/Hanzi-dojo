@@ -9,6 +9,7 @@ import { flashcardAudio, loadTtsAudio } from './ttsAudio'
 import { getDictEntryByWord } from './dictSearch'
 import AudioButton from './AudioButton'
 import { X, Sparkles } from 'lucide-react'
+import { useBackHandler } from './useBackHandler'
 
 // Stuck-word coach: a calm bottom-sheet that meets a word that keeps slipping
 // from a fresh angle — slow audio, the word inside a real sentence, and (for
@@ -23,6 +24,9 @@ export default function StuckWordCoach({ vocab, onClose }) {
   const isChinese = language === 'chinese'
   const theme = languageTheme(language)
   const accent = theme.accentHex
+
+  // Android's hardware Back closes the sheet, not the session behind it.
+  useBackHandler(Boolean(vocab), onClose)
 
   useEffect(() => {
     if (!vocab) return

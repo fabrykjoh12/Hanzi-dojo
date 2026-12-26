@@ -30,6 +30,7 @@ import { RevealEnglishButton } from './ReadingScaffold'
 import { loadTtsAudio, utteranceAudio } from './ttsAudio'
 import { trapDialogFocus } from './dialogFocus'
 import { floatingBottom } from './bottomBar'
+import { useBackHandler } from './useBackHandler'
 
 // HSKStory-inspired immersion reader for BOTH languages. Light theme. Tap a word
 // for a bottom-sheet definition; pinyin (Chinese) / furigana (Japanese) and
@@ -747,6 +748,11 @@ export default function StoryReaderImmersive({ story, vocabMap, userCards, setUs
     return () => window.removeEventListener('keydown', onKey)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [Boolean(sel), settingsOpen])
+  // Android's hardware Back, in the same order.
+  useBackHandler(Boolean(sel) || settingsOpen, () => {
+    if (sel) clearReading()
+    else setSettingsOpen(false)
+  })
   const anchored = Boolean(sel) && popMode !== 'sheet'
 
   // Dialog focus, the WordLookupSheet pattern (see dialogFocus.js): remember the

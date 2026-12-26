@@ -4,6 +4,7 @@ import { fetchPagedSafe } from './supabasePaging'
 import { PLACEMENT_QUESTION_COUNT, PLACEMENT_PASS_RATIO } from './tiers'
 import { buildMcqQuestions } from './mcq'
 import { Check, X, ShieldCheck } from 'lucide-react'
+import { useBackHandler } from './useBackHandler'
 
 // Multiple-choice questions for the placement quiz come from the shared MCQ
 // builder (src/mcq.js), which the public reading assessment reuses too.
@@ -23,6 +24,9 @@ export default function PlacementTest({
   const [correctCount, setCorrectCount] = useState(0)
   const [phase, setPhase] = useState('quiz')   // 'quiz' | 'result' | 'unavailable'
   const [passed, setPassed] = useState(false)
+
+  // Android's hardware Back returns to the level list, like Cancel.
+  useBackHandler(true, onCancel)
 
   useEffect(() => {
     let cancelled = false

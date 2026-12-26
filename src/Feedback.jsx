@@ -7,6 +7,7 @@ import { BUILD_SHA } from './version'
 import { MessageCircleHeart, X, Bug, Lightbulb, MessageSquare } from 'lucide-react'
 import { trapDialogFocus } from './dialogFocus'
 import { floatingBottom } from './bottomBar'
+import { useBackHandler } from './useBackHandler'
 
 // A small always-available way for users to send bug reports and ideas
 // straight into the database, no email/GitHub account required. Floating
@@ -54,6 +55,7 @@ export default function Feedback({ session, profile, view, navVisible = true, va
     setMessage('')
     setError(null)
   }
+  useBackHandler(open, close)
 
   async function send() {
     if (!canSend) return

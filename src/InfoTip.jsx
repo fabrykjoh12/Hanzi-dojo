@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useId } from 'react'
+import { useBackHandler } from './useBackHandler'
 
 // The button's accessible name comes from the text it reveals, not a hardcoded
 // question — this tip explains more than one thing (Profile and Test both use
@@ -39,6 +40,8 @@ export default function InfoTip({ accentHex, text }) {
       document.removeEventListener('keydown', handleKey)
     }
   }, [pos])
+
+  useBackHandler(Boolean(pos), () => setPos(null))
 
   // Move focus into the panel once it is open, so a screen reader reads the
   // explanation instead of leaving the learner on a "?" that appeared to do
