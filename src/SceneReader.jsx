@@ -69,8 +69,10 @@ export default function SceneReader(props) {
           furigana — has to scroll inside the stage rather than push the
           controls out of the shell. */}
       <div
-        style={{ flex: 1, minHeight: 0, overflowY: 'auto', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '24px 28px' }}>
-        <div style={{ maxWidth: '620px', width: '100%' }}>
+        style={{ flex: 1, minHeight: 0, overflowY: 'auto', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', padding: '24px 28px' }}>
+        {/* Auto margins, not justify-content: center — in a scroll container
+            that pushes a tall scene's top out of reach (see Study.jsx). */}
+        <div style={{ maxWidth: '620px', width: '100%', margin: 'auto 0' }}>
           {beat && beat.emoji && (
             <div aria-hidden="true" style={{ fontSize: '72px', lineHeight: 1, marginBottom: '26px' }}>{beat.emoji}</div>
           )}

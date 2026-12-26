@@ -302,3 +302,25 @@ test.describe('Story reader', () => {
     await expect(page.getByText('zhōng wén')).toBeVisible();
   });
 });
+
+test.describe('Scene reader on a short screen', () => {
+  test.use({ viewport: { width: 568, height: 320 } });
+
+  // The scene is centred inside its own scroll area. With `justify-content:
+  // center` a scene taller than the stage lost its top — the picture and the
+  // start of the line — above the furthest-up scroll position.
+  test('the top of a scene can be scrolled to', async ({ page }) => {
+    await page.goto('/stories/st3');
+    await page.getByRole('button', { name: /Start reading/i }).click();
+    await expect(page.getByText('1 / 3')).toBeVisible();
+
+    const unreachable = await page.evaluate(() => {
+      const scene = [...document.querySelectorAll('[aria-hidden="true"]')].find(el => el.textContent === '🌧️');
+      let scroller = scene;
+      while (scroller && getComputedStyle(scroller).overflowY !== 'auto') scroller = scroller.parentElement;
+      scroller.scrollTop = 0;
+      return Math.round(scroller.getBoundingClientRect().top - scene.getBoundingClientRect().top);
+    });
+    expect(unreachable).toBeLessThanOrEqual(0);
+  });
+});

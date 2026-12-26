@@ -1442,12 +1442,18 @@ export default function Study({ session, profile, track, mode = 'review', onBack
             style={{
               flex: 1, minHeight: 0, overflowY: 'auto',
               display: 'flex', flexDirection: 'column',
-              alignItems: 'center', justifyContent: 'center',
+              alignItems: 'center',
               textAlign: 'center', padding: layout.contentPadding,
               transformOrigin: 'center', willChange: 'transform',
               animation: 'hd-flip-in 260ms ease',
             }}
           >
+            {/* Centred with auto margins, NOT justify-content: center. In a
+                scroll container the latter pushes the overflow out of the TOP,
+                where no scroll can reach it — on a short screen the first thing
+                lost was the word itself. Auto margins centre while there is
+                room and collapse to 0 when there is not. */}
+            <div style={{ width: '100%', margin: 'auto 0' }}>
             {wordFuri ? (
               <div style={{
                 fontSize: charFontSize, fontWeight: 400, color: 'var(--text)',
@@ -1600,6 +1606,7 @@ export default function Study({ session, profile, track, mode = 'review', onBack
                 )}
               </div>
             )}
+            </div>
           </div>
 
           {/* The prompt line is the first thing sacrificed on a short phone —
